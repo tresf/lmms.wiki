@@ -45,3 +45,6 @@
  ```
  del CMakeCache.txt
  ```
+
+
+ FIXME - Can't find Qt4
