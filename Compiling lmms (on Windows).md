@@ -26,10 +26,17 @@
   ```bash
   ./extract_debs.sh
   ```
- 10. Move extracted files to the appropriate location
 
- ```bash
- mv ./ppa/opt /
- mv ./ppa/usr /
+(NOT TESTED)
+ 10. Move all folders from `C:\MinGW\msys\1.0\home\%USERNAME%\ppa\opt\mingw32` to `C:\MinGW\mingw32\`
+
+ 11. Download and extract [lmms source](https://github.com/LMMS/lmms/archive/master.zip) to `%USERPROFILE%\lmms`
+
+ 12.  Start build with MinGW environment:
+
+ ```batch
+ cd lmms
+ mkdir build target
+ cd build
+ cmake -G "MinGW Makefiles" .. -DCMAKE_INSTALL_PREFIX=../target/
  ```
- 11. Download and extract [lmms source](https://github.com/LMMS/lmms/archive/master.zip) to `C:\MinGW\msys\1.0\home\%USERNAME%`
