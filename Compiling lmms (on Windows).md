@@ -45,6 +45,7 @@
  ```
  del CMakeCache.txt
  ```
-
+![image](https://cloud.githubusercontent.com/assets/6345473/5543662/6ef906a6-8ac5-11e4-959d-f8b954f6f999.png)
+ 
 
  FIXME - Can't find Qt4
