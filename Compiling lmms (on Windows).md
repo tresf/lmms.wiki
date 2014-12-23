@@ -30,5 +30,5 @@
 
  ```bash
  mv ./ppa/opt /
- mv ./ppa/include /
+ mv ./ppa/usr /
  ```
