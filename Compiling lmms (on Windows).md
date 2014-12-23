@@ -27,7 +27,7 @@
   ./extract_debs.sh
   ```
 
-(NOT TESTED)
+  (WARNING, BELOW NOT TESTED)
  10. Move all folders from `C:\MinGW\msys\1.0\home\%USERNAME%\ppa\opt\mingw32` to `C:\MinGW\mingw32\`
 
  11. Download and extract [lmms source](https://github.com/LMMS/lmms/archive/master.zip) to `%USERPROFILE%\lmms`
