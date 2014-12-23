@@ -32,11 +32,16 @@
 
  11. Download and extract [lmms source](https://github.com/LMMS/lmms/archive/master.zip) to `%USERPROFILE%\lmms`
 
- 12.  Start build with MinGW environment:
+ 12.  Start build with MinGW environment from Command Prompt (cmd):
 
  ```batch
  cd lmms
  mkdir build target
  cd build
  cmake -G "MinGW Makefiles" .. -DCMAKE_INSTALL_PREFIX=../target/
+ ```
+
+ 13. Remove CMakeCache file after making changes:
+ ```
+ del CMakeCache.txt
  ```
