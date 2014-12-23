@@ -12,10 +12,10 @@
    ```
  3. Download [`wget.exe`](http://sourceforge.net/project/downloading.php?groupname=mingw&filename=wget-1.9.1-mingwPORT.tar.bz2&use_mirror=softlayer)
   * Using 7zip, extract wget.exe to `C:\MinGW\msys\1.0\bin`
- 4. Add `C:\MinGW\bin` to your system PATH
- 5. Download [`fetch_ppa.sh`](https://gist.githubusercontent.com/tresf/445828d7da04d2cc8d26/raw/63494adf7ebbf48ec3a1cf6b76b5536af64c74cd/fetch_ppa.sh) to `C:\MinGW\msys\1.0\home\%USERNAME%`
- 6. Download [`extract_debs.sh`](https://gist.githubusercontent.com/tresf/445828d7da04d2cc8d26/raw/46c88c892c3db8d1f7b0491def3d2d6413818be6/extract_debs.sh) to `C:\MinGW\msys\1.0\home\%USERNAME%`
- 7. Open msys `C:\MinGW\msys\1.0\msys.bat`
+ 4. Add `C:\MinGW\bin` to your system PATH (adds `ar.exe` utility)
+ 5. Download [`tresf/fetch_ppa.sh`](https://gist.githubusercontent.com/tresf/445828d7da04d2cc8d26/raw/63494adf7ebbf48ec3a1cf6b76b5536af64c74cd/fetch_ppa.sh) to `C:\MinGW\msys\1.0\home\%USERNAME%`
+ 6. Download [`tresf/extract_debs.sh`](https://gist.githubusercontent.com/tresf/445828d7da04d2cc8d26/raw/46c88c892c3db8d1f7b0491def3d2d6413818be6/extract_debs.sh) to `C:\MinGW\msys\1.0\home\%USERNAME%`
+ 7. Launch msys using `C:\MinGW\msys\1.0\msys.bat`
  8. Get all Deb packages:
 
   ```bash
