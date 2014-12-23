@@ -27,6 +27,7 @@
   ./extract_debs.sh
   ```
  * Move extracted files to the appropriate location
+
  ```bash
  mv ./ppa/opt /
  mv ./ppa/include /
