@@ -5,7 +5,7 @@
   * mingw32-gcc-g++
   * msys-base
  * Download fetch_ppa.sh
-  * Open msys
+  * Open msys `C:\MinGW\msys\1.0\msys.bat`
   * chmod +x fetch_ppa.sh
  * Download extract_debs.sh
   * Open msys
