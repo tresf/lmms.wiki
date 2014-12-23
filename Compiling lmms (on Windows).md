@@ -21,14 +21,15 @@
   ```bash
   ./fetch_ppa.sh
   ```
- * Extract all deb packages:
+ 9. Extract all deb packages:
 
   ```bash
   ./extract_debs.sh
   ```
- * Move extracted files to the appropriate location
+ 10. Move extracted files to the appropriate location
 
  ```bash
  mv ./ppa/opt /
  mv ./ppa/usr /
  ```
+ 11. Download and extract [lmms source](https://github.com/LMMS/lmms/archive/master.zip) to `C:\MinGW\msys\1.0\home\%USERNAME%`
