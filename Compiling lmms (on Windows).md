@@ -4,12 +4,12 @@
  2. Download [Mingw for Windows](http://www.mingw.org/download/installer?) (online installer)
   * Launch **MinGW Installation Manager**, select the following packages:
 
-   ```
-   mingw-developer-toolkit
-   mingw32-base
-   mingw32-gcc-g++
-   msys-base
-   ```
+    ```
+    mingw-developer-toolkit
+    mingw32-base
+    mingw32-gcc-g++
+    msys-base
+    ```
  3. Download [`wget.exe`](http://sourceforge.net/project/downloading.php?groupname=mingw&filename=wget-1.9.1-mingwPORT.tar.bz2&use_mirror=softlayer) (sourceforge.net)
   * Using [7zip](http://www.7-zip.org/download.html) (7-zip.org), extract wget.exe to `C:\MinGW\msys\1.0\bin`
  4. Add `C:\MinGW\bin` to your system PATH (adds `ar.exe` utility)
