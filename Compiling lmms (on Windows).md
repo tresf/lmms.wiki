@@ -11,9 +11,9 @@
     msys-base
     ```
  2. Install pkg-config:
-  * Download [`pkgconfig`] (http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/pkg-config_0.23-3_win32.zip)
+  * Download [`pkgconfig`] (http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/pkg-config_0.23-3_win32.zip) (gnome.org)
   * Extract `pkg-config.exe` to `C:\MinGW\bin`
-  * Download [`glib`](http://ftp.gnome.org/pub/gnome/binaries/win32/glib/2.28/glib_2.28.1-1_win32.zip)
+  * Download [`glib`](http://ftp.gnome.org/pub/gnome/binaries/win32/glib/2.28/glib_2.28.1-1_win32.zip) (gnome.org)
   * Extract `liglib-2.0-0.dll` to `C:\MinGW\bin`
   * Copy `C:\MinGW\bin\libintl-8.dll` to `C:\MinGW\bin\intl.dll`
  3. Download [`wget.exe`](http://sourceforge.net/project/downloading.php?groupname=mingw&filename=wget-1.9.1-mingwPORT.tar.bz2&use_mirror=softlayer) (sourceforge.net)
