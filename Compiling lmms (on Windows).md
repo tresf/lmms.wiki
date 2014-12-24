@@ -1,4 +1,5 @@
 # Compile LMMS on Windows
+## WARNING:  This is a WIP and not currently working!
  1. Download [CMake for Windows](http://www.cmake.org/download/)
   * When prompted, add CMake to your System PATH
  2. Download [Mingw for Windows](http://www.mingw.org/download/installer?) (online installer)
