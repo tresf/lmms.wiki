@@ -1,3 +1,8 @@
+http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/pkg-config_0.23-3_win32.zip
+
+http://ftp.gnome.org/pub/gnome/binaries/win32/glib/2.28/glib_2.28.1-1_win32.zip
+
+
 # Compile LMMS on Windows
  1. Download [CMake for Windows](http://www.cmake.org/download/)
   * When prompted, add CMake to your System PATH
