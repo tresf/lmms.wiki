@@ -1,1 +1,1 @@
-[test link](soundcloud://groups/the-best-of-lmms-competition-v2)
+<a href="soundcloud://groups/the-best-of-lmms-competition-v2">test link</a>
