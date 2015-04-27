@@ -39,6 +39,7 @@
     * Add X/Y pad to Delay FX plugin ([screenshot](https://cloud.githubusercontent.com/assets/7412852/6128388/2eb0cd2a-b12d-11e4-87dd-97baadca3017.png))
     * Added deselect shortcut support for Piano Roll (`CTRL + SHIFT + D`)
     * Adjacently insert cloned tracks (#170)
+    * Status message on splash screen during load (#1696)
     * Display plugin information for native plugins (#1985)
   * Bug Fixes
     * "Code profiling" driven performance and bug fixes
@@ -57,6 +58,7 @@
     * Fix output range/NaNs in SFXR instrument (#1879)
     * Better clamping behavior in automation editor (#1907)
     * Fix distorted sound with Multiband EQ
+    * Fix opening projects with non-ASCII characters in the name (#1995)
     * Prevent running as root on Linux / Unix / Mac (override available)
   * Languages/Locale
     * Better handling of non-ASCII (Latin1) characters (#1325)
