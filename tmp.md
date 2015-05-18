@@ -79,4 +79,3 @@
   * SoundFonts (`.sf2`) do not work on Apple (Please see bug #649)
   * Projects open to a blank project every time when opened from Finder or Desktop (Please see bug #665)
   * ZynAddSubFX "Show GUI" button does not work on Apple (Please see bug #703)
-  * Fixed crash when something happens
