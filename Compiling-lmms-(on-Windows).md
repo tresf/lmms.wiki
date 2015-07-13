@@ -2,7 +2,7 @@
 ## WARNING:  This is a WIP and not currently working!
  1. Download [CMake for Windows](http://www.cmake.org/download/)
   * When prompted, add CMake to your System PATH
- 2. Download [Mingw for Windows](http://www.mingw.org/download/installer?) (online installer)
+ 1. Download [Mingw for Windows](http://www.mingw.org/download/installer?) (online installer)
   * Launch **MinGW Installation Manager**, select the following packages:
 
     ```
@@ -16,48 +16,61 @@
     ```
      mingw32-pthreads-w32
     ```
- 2. Install pkg-config:
+ 1. Install pkg-config:
   * Download [`pkgconfig`] (http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/pkg-config_0.23-3_win32.zip) (gnome.org)
   * Extract `pkg-config.exe` to `C:\MinGW\bin`
   * Download [`glib`](http://ftp.gnome.org/pub/gnome/binaries/win32/glib/2.28/glib_2.28.1-1_win32.zip) (gnome.org)
   * Extract `libglib-2.0-0.dll` to `C:\MinGW\bin`
   * Copy `C:\MinGW\bin\libintl-8.dll` to `C:\MinGW\bin\intl.dll`
- 3. Download [`wget.exe`](http://sourceforge.net/project/downloading.php?groupname=mingw&filename=wget-1.9.1-mingwPORT.tar.bz2&use_mirror=softlayer) (sourceforge.net)
+ 1. Download [`wget`](http://sourceforge.net/project/downloading.php?groupname=mingw&filename=wget-1.9.1-mingwPORT.tar.bz2&use_mirror=softlayer) (sourceforge.net)
   * Using [7zip](http://www.7-zip.org/download.html) (7-zip.org), extract wget.exe to `C:\MinGW\msys\1.0\bin`
- 4. Add `C:\MinGW\bin` to your system PATH (adds `ar.exe` utility)
- 5. Download [`tresf/fetch_ppa.sh`](https://gist.githubusercontent.com/tresf/445828d7da04d2cc8d26/raw/63494adf7ebbf48ec3a1cf6b76b5536af64c74cd/fetch_ppa.sh) to `C:\MinGW\msys\1.0\home\%USERNAME%`
- 6. Download [`tresf/extract_debs.sh`](https://gist.githubusercontent.com/tresf/445828d7da04d2cc8d26/raw/46c88c892c3db8d1f7b0491def3d2d6413818be6/extract_debs.sh) to `C:\MinGW\msys\1.0\home\%USERNAME%`
- 7. Launch msys using `C:\MinGW\msys\1.0\msys.bat`
- 8. Get all Deb packages:
+ 1. Download [`gzip`](http://www.gzip.org/gzip124xN.zip)
+  * Extract `gzip.exe` to `C:\MinGW\bin`
+ 1. Add `C:\MinGW\bin` to your system PATH (adds `ar.exe` utility)
+ 1. Download [`Qt 4.8.6`](http://ftp.fau.de/qtproject/archive/qt/4.8/4.8.6/qt-opensource-windows-x86-mingw482-4.8.6-1.exe)
+  * Install it in its defualt folder
+ 1. Add `C:\Qt\4.8.6\bin` to your system PATH
+ 1. Download [`tresf/fetch_ppa.sh`](https://gist.githubusercontent.com/tresf/445828d7da04d2cc8d26/raw/63494adf7ebbf48ec3a1cf6b76b5536af64c74cd/fetch_ppa.sh) to `C:\MinGW\msys\1.0\home\%USERNAME%`
+ 1. Download [`tresf/extract_debs.sh`](https://gist.githubusercontent.com/tresf/445828d7da04d2cc8d26/raw/46c88c892c3db8d1f7b0491def3d2d6413818be6/extract_debs.sh) to `C:\MinGW\msys\1.0\home\%USERNAME%`
+ 1. Launch msys using `C:\MinGW\msys\1.0\msys.bat`
+ 1. Get all Deb packages:
 
   ```bash
   ./fetch_ppa.sh
   ```
- 9. Extract all deb packages:
+ 1. Extract all deb packages:
 
   ```bash
   ./extract_debs.sh
   ```
 
   (WARNING, BELOW NOT TESTED)
- 10. Move all folders from `C:\MinGW\msys\1.0\home\%USERNAME%\ppa\opt\mingw32` to `C:\MinGW\mingw32\`
+ 1. Move all folders from `C:\MinGW\msys\1.0\home\%USERNAME%\ppa\opt\mingw32` to `C:\MinGW\mingw32\`
 
- 11. Download and extract [lmms source](https://github.com/LMMS/lmms/archive/master.zip) to `%USERPROFILE%\lmms`
+ 1. Download and extract [lmms source](https://github.com/LMMS/lmms/archive/master.zip) to `%USERPROFILE%\lmms`
 
- 12. Start build with MinGW environment from Command Prompt (cmd):
+ 1. Open the Command Prompt (cmd)
+
+ 1. Change the pkg-config path, so it founds our libs:
+ 
+ ```batch
+ set PKG_CONFIG_PATH=C:\MinGW\mingw32\lib\pkgconfig;
+ ```
+
+ 1. Start build with MinGW environment:
 
  ```batch
  cd lmms
  mkdir build target
  cd build
+ # Remove CMakeCache.txt if this isn't the first time you run CMake
+ del CMakeCache.txt
  cmake -G "MinGW Makefiles" .. -DCMAKE_INSTALL_PREFIX=../target/
  ```
 
- 13. Remove CMakeCache file after making changes:
+ 1. Run make
+ ```batch
+ make
  ```
- del CMakeCache.txt
- ```
-![image](https://cloud.githubusercontent.com/assets/6345473/5543662/6ef906a6-8ac5-11e4-959d-f8b954f6f999.png)
- 
 
- FIXME - Can't find Qt4
+ FIXME - https://gist.github.com/Umcaruje/3c2038dfba8bd762344e PThreads error.
