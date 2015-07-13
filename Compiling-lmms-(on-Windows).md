@@ -11,10 +11,10 @@
     mingw32-gcc-g++
     msys-base
     ```
-  * And under "All Package"
+  * And under "All Packages"
 
     ```
-    pthreads
+     mingw32-pthreads-w32
     ```
  2. Install pkg-config:
   * Download [`pkgconfig`] (http://ftp.gnome.org/pub/gnome/binaries/win32/dependencies/pkg-config_0.23-3_win32.zip) (gnome.org)
