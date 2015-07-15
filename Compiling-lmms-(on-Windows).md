@@ -21,8 +21,6 @@
    wget https://gist.githubusercontent.com/Umcaruje/1966a7a747fb393c41e6/raw/46c88c892c3db8d1f7b0491def3d2d6413818be6/extract_debs.sh --no-check-certificate
    ```
 
- 1. Edit `fetch_ppa.sh` with a text editor, change `PPA_ARCH=i386` to `PPA_ARCH=amd64`
-
  1. Download deb packages (takes about 10 minutes on a good connection)
 
    ```bash
