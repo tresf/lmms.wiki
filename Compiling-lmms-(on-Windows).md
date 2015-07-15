@@ -12,7 +12,7 @@
  1. Download `fetch_ppa.sh` helper script
 
    ```bash
-   wget https://gist.githubusercontent.com/Umcaruje/1966a7a747fb393c41e6/raw/dea86c2678bb524f495a0ecd68a1ad7864060f5a/fetch_ppa.sh --no-check-certificate
+   wget https://gist.githubusercontent.com/Umcaruje/1966a7a747fb393c41e6/raw/de80e4010b7d66525604a4da48750ea10af37ee2/fetch_ppa.sh --no-check-certificate
    ```
 
  1. Download `extract_debs.sh` helper script
