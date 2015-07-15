@@ -7,7 +7,7 @@
  1. Install dependencies (WIP)
 
    ```bash
-   pacman -S git pkgconfig make wget p7zip gzip
+   pacman -S git pkgconfig make wget p7zip gzip binutils
    ```
  1. Download `fetch_ppa.sh` helper script
 
@@ -30,6 +30,10 @@
    ```
 
  1. Extract deb packages (fixme, where is AR command?)
+
+   ```bash
+   ./extract_debs.sh
+   ```
 
 ###Old steps with mwingw32
 
