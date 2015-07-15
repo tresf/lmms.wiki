@@ -43,7 +43,20 @@
 
  1. Ignore `~/ppa/usr` (only contains command documentation)
 
- 1. 
+ 1. Configure git to ignore bad certs (necessary evil unless you want to setup CA certs)
+
+   ```bash
+   mkdir .git; touch .git/config
+   git config --global http.sslverify false
+   ```
+ 
+ 1. Clone the code repository
+
+  ```bash
+  git clone -b master https://github.com/lmms/lmms.git
+  ``` 
+
+ 1. To be continued... 
 
 ###Old steps with mwingw32
 
