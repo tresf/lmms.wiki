@@ -1,5 +1,38 @@
 # Compile LMMS on Windows
 ## WARNING:  This is a WIP and not currently working!
+
+###New experimental steps with msys2/mingw64
+
+ 1. Install `msys2` per [stackoverflow/30071634](http://stackoverflow.com/a/30071634/3196753)
+ 1. Install dependencies (WIP)
+
+   ```bash
+   pacman -S git pkgconfig make wget p7zip gzip
+   ```
+ 1. Fetch ppa helper script
+
+   ```bash
+   wget https://gist.githubusercontent.com/Umcaruje/1966a7a747fb393c41e6/raw/dea86c2678bb524f495a0ecd68a1ad7864060f5a/fetch_ppa.sh --no-check-certificate
+   ```
+
+ 1. Fetch ppa extract script
+
+   ```bash
+   wget https://gist.githubusercontent.com/Umcaruje/1966a7a747fb393c41e6/raw/46c88c892c3db8d1f7b0491def3d2d6413818be6/extract_debs.sh --no-check-certificate
+   ```
+
+ 1. Edit `fetch_ppa.sh` with a text editor, change `PPA_ARCH=i386` to `PPA_ARCH=amd64`
+
+ 1. Download deb packages (takes about 10 minutes on a good connection)
+
+   ```bash
+   ./fetch_ppa.sh
+   ```
+
+ 1. Extract deb packages (fixme, where is AR command?)
+
+###Old steps with mwingw32
+
  1. Download [CMake for Windows](http://www.cmake.org/download/)
   * When prompted, add CMake to your System PATH
  1. Download [Mingw for Windows](http://www.mingw.org/download/installer?) (online installer)
