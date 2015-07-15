@@ -66,7 +66,7 @@
   cd ~/lmms
   mkdir build target
   cd build
-  cmake .. -DCMAKE_INSTALL_PREFIX=../target
+  cmake .. -DCMAKE_INSTALL_PREFIX=../target -DCMAKE_SYSTEM_NAME=Generic
   ```
 
  1. To be continued... 
