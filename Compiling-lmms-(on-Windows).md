@@ -9,6 +9,12 @@
    ```bash
    pacman -S git pkgconfig make wget p7zip gzip tar binutils
    ```
+
+   ```bash
+   # Possibly needed
+   pacman -s mingw-w64-x86_64-qt4
+   ```
+
  1. Download `fetch_ppa.sh` helper script
 
    ```bash
@@ -53,6 +59,15 @@
   ```bash
   git clone -b master https://github.com/lmms/lmms.git
   ``` 
+
+ 1. Run cmake
+ 
+  ```bash
+  cd ~/lmms
+  mkdir build target
+  cd build
+  cmake .. -DCMAKE_INSTALL_PREFIX=../target
+  ```
 
  1. To be continued... 
 
