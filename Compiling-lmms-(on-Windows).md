@@ -9,13 +9,13 @@
    ```bash
    pacman -S git pkgconfig make wget p7zip gzip
    ```
- 1. Fetch ppa helper script
+ 1. Download `fetch_ppa.sh` helper script
 
    ```bash
    wget https://gist.githubusercontent.com/Umcaruje/1966a7a747fb393c41e6/raw/dea86c2678bb524f495a0ecd68a1ad7864060f5a/fetch_ppa.sh --no-check-certificate
    ```
 
- 1. Fetch ppa extract script
+ 1. Download `extract_debs.sh` helper script
 
    ```bash
    wget https://gist.githubusercontent.com/Umcaruje/1966a7a747fb393c41e6/raw/46c88c892c3db8d1f7b0491def3d2d6413818be6/extract_debs.sh --no-check-certificate
