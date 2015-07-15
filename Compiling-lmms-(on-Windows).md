@@ -7,7 +7,7 @@
  1. Install dependencies (WIP)
 
    ```bash
-   pacman -S git pkgconfig make wget p7zip gzip binutils
+   pacman -S git pkgconfig make wget p7zip gzip tar binutils
    ```
  1. Download `fetch_ppa.sh` helper script
 
