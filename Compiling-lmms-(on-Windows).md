@@ -30,8 +30,8 @@
  1. Download [`Qt 4.8.6`](http://ftp.fau.de/qtproject/archive/qt/4.8/4.8.6/qt-opensource-windows-x86-mingw482-4.8.6-1.exe)
   * Install it in its defualt folder
  1. Add `C:\Qt\4.8.6\bin` to your system PATH
- 1. Download [`tresf/fetch_ppa.sh`](https://gist.githubusercontent.com/tresf/445828d7da04d2cc8d26/raw/63494adf7ebbf48ec3a1cf6b76b5536af64c74cd/fetch_ppa.sh) to `C:\MinGW\msys\1.0\home\%USERNAME%`
- 1. Download [`tresf/extract_debs.sh`](https://gist.githubusercontent.com/tresf/445828d7da04d2cc8d26/raw/46c88c892c3db8d1f7b0491def3d2d6413818be6/extract_debs.sh) to `C:\MinGW\msys\1.0\home\%USERNAME%`
+ 1. Download [`Umcaruje/fetch_ppa.sh`](https://gist.githubusercontent.com/Umcaruje/1966a7a747fb393c41e6/raw/dea86c2678bb524f495a0ecd68a1ad7864060f5a/fetch_ppa.sh) to `C:\MinGW\msys\1.0\home\%USERNAME%`
+ 1. Download [`Umcaruje/extract_debs.sh`](https://gist.githubusercontent.com/Umcaruje/1966a7a747fb393c41e6/raw/46c88c892c3db8d1f7b0491def3d2d6413818be6/extract_debs.sh) to `C:\MinGW\msys\1.0\home\%USERNAME%`
  1. Launch msys using `C:\MinGW\msys\1.0\msys.bat`
  1. Get all Deb packages:
 
