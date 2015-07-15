@@ -29,11 +29,21 @@
    ./fetch_ppa.sh
    ```
 
- 1. Extract deb packages (fixme, where is AR command?)
+ 1. Extract DLLs from deb packages
 
    ```bash
    ./extract_debs.sh
    ```
+
+ 1. Move the `~/ppa/opt` directory
+
+   ```bash
+   mv ppa/opt /
+   ```
+
+ 1. Ignore `~/ppa/usr` (only contains command documentation)
+
+ 1. 
 
 ###Old steps with mwingw32
 
