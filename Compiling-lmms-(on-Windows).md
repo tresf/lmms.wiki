@@ -39,7 +39,7 @@
    ./extract_debs.sh
    ```
 
- 1. Move the `~/ppa/opt` directory
+ 1. Move the `~/ppa/opt` directory **FIXME:  Needs to merge w/ msys2 mingw64**
 
    ```bash
    mv ppa/opt /
@@ -60,13 +60,20 @@
   git clone -b master https://github.com/lmms/lmms.git
   ``` 
 
- 1. Run cmake
+ 1. Patch Win64 toolchain file `cmake/modules/Win64Toolchain.cmake`
+  ```cmake
+  SET(MINGW_PREFIX /mingw64)
+  SET(MINGW_PREFIX32 /mingw32)
+  ```
+
+ 1. Patch MinGW toolchain file `cmake/modules/MinGWCrossCompile.cmake`
  
-  ```bash
-  cd ~/lmms
-  mkdir build target
-  cd build
-  cmake .. -DCMAKE_INSTALL_PREFIX=../target -DCMAKE_SYSTEM_NAME=Generic
+  ```cmake
+  # comment-out line 10
+  # SET(MINGW_TOOL_PREFIX ...
+
+  # comment-out line 31
+  # SET(QT_QMAKE_EXECUTABLE ...
   ```
 
  1. To be continued... 
