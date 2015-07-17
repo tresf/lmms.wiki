@@ -48,6 +48,11 @@
 
  1. Ignore `~/ppa/usr` (only contains command documentation)
 
+ 1. Download a Windows build of `fluid.exe`
+   ```bash
+   wget http://www.muquit.com/muquit/software/fluid_hack/fluid.exe -O /mingw64/bin/fluid.exe
+   ```
+
  1. Configure git to ignore bad certs (necessary evil unless you want to setup CA certs)
 
    ```bash
