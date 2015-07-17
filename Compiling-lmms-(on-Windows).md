@@ -39,10 +39,11 @@
    ./extract_debs.sh
    ```
 
- 1. Move the `~/ppa/opt` directory **FIXME:  Needs to merge w/ msys2 mingw64**
+ 1. Copy the `mingw32` and `mingw64` directories to `/` (to match msys2 environment)
 
    ```bash
-   mv ppa/opt /
+   # -r = recursive; -n = don't clobber existing files
+   cp -rn ppa/opt/mingw* /
    ```
 
  1. Ignore `~/ppa/usr` (only contains command documentation)
@@ -69,10 +70,13 @@
  1. Patch MinGW toolchain file `cmake/modules/MinGWCrossCompile.cmake`
  
   ```cmake
-  # comment-out line 10
+  # line :10, comment out:
   # SET(MINGW_TOOL_PREFIX ...
 
-  # comment-out line 31
+  # line :28, comment out:
+  # SET(PKG_CONFIG_EXECUTABLE ...
+
+  # line :31, comment out:
   # SET(QT_QMAKE_EXECUTABLE ...
   ```
 
