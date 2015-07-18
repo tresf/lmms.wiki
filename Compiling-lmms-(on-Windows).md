@@ -1,7 +1,7 @@
 # Compile LMMS on Windows
 ## WARNING:  This is a WIP and not currently working!
 
-###New experimental steps with msys2/mingw64
+###New experimental steps with msys2/mingw-w64
 
  1. Install `msys2` per [stackoverflow/30071634](http://stackoverflow.com/a/30071634/3196753)
  1. Install dependencies (WIP)
@@ -87,7 +87,7 @@
 
  1. To be continued... 
 
-###Old steps with mwingw32
+###Old steps with mingw32
 
  1. Download [CMake for Windows](http://www.cmake.org/download/)
   * When prompted, add CMake to your System PATH
