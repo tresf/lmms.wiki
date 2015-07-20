@@ -117,6 +117,13 @@
       mklink /d C:\home c:\msys64\home
       ```
 
+ 1. Enable `-fpermissive` in Zyn's make file
+  ```cmake
+  # line :20
+  SET(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -O2 -Wno-write-strings -Wno-deprecated-declarations -fpermissive")
+                                                                             HERE ------------^
+  ```
+
  1. Run configure
 
   ```bash
