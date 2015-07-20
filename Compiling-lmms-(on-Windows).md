@@ -39,11 +39,16 @@
    ./extract_debs.sh
    ```
 
+ 1. Change permissions of `qconfig.h` to allow overwrite:
+   ```bash
+   chmod u+w /mingw64/include/qt4/Qt/qconfig.h
+   chmod u+w /mingw64/include/qt4/QtCore/qconfig.h
+   ```
  1. Copy the `mingw32` and `mingw64` directories to `/` (to match msys2 environment)
 
    ```bash
-   # -r = recursive; -n = don't clobber existing files
-   cp -rn ppa/opt/mingw* /
+   # \cp = clobber existing files, mandatory!
+   \cp -rn ppa/opt/mingw* /
    ```
 
  1. Ignore `~/ppa/usr` (only contains command documentation)
