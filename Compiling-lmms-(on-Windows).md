@@ -106,7 +106,16 @@
   SET(CMAKE_CXX_USE_RESPONSE_FILE_FOR_INCLUDES OFF)
   SET(CMAKE_CXX_RESPONSE_FILE_FOR_OBJECTS OFF)
   ```
-   
+
+ 1. Create symbolic links for CMD-style paths (workaround msys2's [`moc.exe`](https://gist.github.com/tresf/de0aad39c36e076e61a1) issue)
+
+   * Open CMD as administrator (Start, "CMD", `CTRL + SHIFT + ENTER`)
+   * Run the following commands:
+
+      ```cmd
+      mklink /d C:\mingw64 c:\msys64\mingw64
+      mklink /d C:\home c:\msys64\home
+      ```
 
  1. Run configure
 
