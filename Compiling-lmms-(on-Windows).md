@@ -85,6 +85,14 @@
   # SET(QT_QMAKE_EXECUTABLE ...
   ```
 
+ 1. Disable using C/C++ response files `CMakeLists.txt`
+  ```
+  # line :6
+  SET(CMAKE_C_USE_RESPONSE_FILE_FOR_INCLUDES OFF)
+  SET(CMAKE_CXX_USE_RESPONSE_FILE_FOR_INCLUDES OFF)
+  ```
+   
+
  1. To be continued... 
 
 ###Old steps with mingw32
