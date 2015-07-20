@@ -1,18 +1,26 @@
 # Compile LMMS on Windows
-## WARNING:  This is a WIP and not currently working!
+## WARNING:  This is a WIP
 
-###New experimental steps with msys2/mingw-w64
+###Using msys2
 
- 1. Install `msys2` per [stackoverflow/30071634](http://stackoverflow.com/a/30071634/3196753)
- 1. Install dependencies (WIP)
+ 1. Download and install `msys2` from https://msys2.github.io/
+
+ 1. Launch MSYS2 shell, update:
 
    ```bash
-   pacman -S git pkgconfig make wget p7zip gzip tar binutils
+   pacman -Syu
    ```
 
+ 1. Install the 64-bit toolchain
+
    ```bash
-   # Possibly needed
-   pacman -s mingw-w64-x86_64-qt4
+   pacman -S mingw-w64-x86_64-gcc
+   ```
+   > **Note:**  For The 32-bit toolchain, rerun the above command, replacing `x86_64` with `i686`
+ 1. Install dependencies
+
+   ```bash
+   pacman -S git pkgconfig make wget p7zip gzip tar binutils mingw-w64-x86_64-qt4
    ```
 
  1. Download `fetch_ppa.sh` helper script
@@ -48,7 +56,7 @@
 
    ```bash
    # \cp = clobber existing files, mandatory!
-   \cp -rn ppa/opt/mingw* /
+   \cp -r ppa/opt/mingw* /
    ```
 
  1. Ignore `~/ppa/usr` (only contains command documentation)
@@ -100,9 +108,24 @@
   ```
    
 
- 1. To be continued... 
+ 1. Run configure
 
-###Old steps with mingw32
+  ```bash
+  cd ~/lmms
+  mkdir build target
+  cd build
+  ../build_mingw64
+  ```
+
+ 1. Build
+
+  ```bash
+  make --VERBOSE=1
+  ```
+
+--- 
+
+###DO NOT USE - OLD STEPS
 
  1. Download [CMake for Windows](http://www.cmake.org/download/)
   * When prompted, add CMake to your System PATH
