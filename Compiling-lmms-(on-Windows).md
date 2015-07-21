@@ -61,11 +61,6 @@
 
  1. Ignore `~/ppa/usr` (only contains command documentation)
 
- 1. Download a Windows build of `fluid.exe`
-   ```bash
-   wget http://www.muquit.com/muquit/software/fluid_hack/fluid.exe -O /mingw64/bin/fluid.exe
-   ```
-
  1. Configure git to ignore bad certs (necessary evil unless you want to setup CA certs)
 
    ```bash
@@ -116,7 +111,28 @@
       mklink /d C:\mingw64 c:\msys64\mingw64
       mklink /d C:\home c:\msys64\home
       ```
+ 1. Build `fluid.exe` from source
 
+   ```bash
+   wget http://fltk.org/pub/fltk/1.3.3/fltk-1.3.3-source.tar.gz
+   tar zxf fltk-1.3.3-source.tar.gz
+   rm fltk-1.3.3-source.tar.gz
+   cd fltk-1.3.3
+   ./configure
+   make
+   make install
+   cd ~/lmms
+   ```
+
+
+ 1. Change path to fluid executable in `plugins/zynaddsubfx/CMakeLists.txt`
+
+   ```cmake
+   IF(MINGW_PREFIX)
+        SET(FLTK_FLUID_EXECUTABLE "/usr/local/bin/fluid")
+                        HERE -----^
+   ENDIF()
+   ```
  1. Enable `-fpermissive` in Zyn's make file `plugins/zynaddsubfx/CMakeLists.txt`
   ```cmake
   # line :20
