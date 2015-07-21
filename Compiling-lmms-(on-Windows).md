@@ -1,3 +1,7 @@
+This tutorial has moved here:
+
+https://github.com/LMMS/lmms/wiki/Compiling-lmms-(On-Windows)
+
 # Compile LMMS on Windows
 ## WARNING:  This is a WIP
 
