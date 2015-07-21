@@ -94,7 +94,8 @@
   ```
 
  1. Disable using C/C++ response files `CMakeLists.txt`
-  ```
+
+  ```cmake
   # line :6
   SET(CMAKE_C_USE_RESPONSE_FILE_FOR_INCLUDES OFF)
   SET(CMAKE_C_USE_RESPONSE_FILE_FOR_OBJECTS OFF)
@@ -134,6 +135,7 @@
    ENDIF()
    ```
  1. Enable `-fpermissive` in Zyn's make file `plugins/zynaddsubfx/CMakeLists.txt`
+
   ```cmake
   # line :20
   SET(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -O2 -Wno-write-strings -Wno-deprecated-declarations -fpermissive")
