@@ -1,11 +1,13 @@
-This tutorial has moved here:
+#This tutorial has moved here:
 
 https://github.com/LMMS/lmms/wiki/Compiling-lmms-(On-Windows)
 
-# Compile LMMS on Windows
-## WARNING:  This is a WIP
+---
 
-###Using msys2
+Compile LMMS on Windows
+WARNING:  This is a WIP
+
+Using msys2
 
  1. Download and install `msys2` from https://msys2.github.io/
 
