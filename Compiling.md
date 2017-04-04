@@ -10,8 +10,8 @@ The following packages are required for building LMMS.  Since most modern deskto
 | Supported | Toolchain | Version | Notes | 
 |-----------|-----------|---------|-------| 
 | ✅ | [`cmake`](https://cmake.org/) | [`2.8.9`](../blob/master/CMakeLists.txt#L1) |  [`lmms>=master`](../tree/master) |
-| ☑️ | [`cmake`](https://cmake.org/) | [`2.8.7`](../blob/stable-1.2/CMakeLists.txt#L1) | [`lmms<=stable-1.2`](../tree/stable-1.2) |
-| ☑️ | [`cmake`](https://cmake.org/) | [`2.4.5`](../blob/stable-1.1/CMakeLists.txt#L1) | [`lmms<=stable-1.1`](../tree/stable-1.1) |
+|     | [`cmake`](https://cmake.org/) | [`2.8.7`](../blob/stable-1.2/CMakeLists.txt#L1) | [`lmms<=stable-1.2`](../tree/stable-1.2) |
+|     | [`cmake`](https://cmake.org/) | [`2.4.5`](../blob/stable-1.1/CMakeLists.txt#L1) | [`lmms<=stable-1.1`](../tree/stable-1.1) |
 
 ### Compiler
 | Supported | Compiler | Version |
@@ -19,7 +19,7 @@ The following packages are required for building LMMS.  Since most modern deskto
 | ✅ | [`gcc/g++`](http://gcc.gnu.org/) | `c++11` |
 | ✅ | [`clang`](http://gcc.gnu.org/) |  |
 | ✅ | [`mingw-w64`](https://sourceforge.net/projects/mingw-w64/) |  | 
-| ⛔️ | [`msvc++`](https://visualstudio.com/vs/cplusplus/) | Not yet supported |
+|     | [`msvc++`](https://visualstudio.com/vs/cplusplus/) | Not yet supported |
 
 ### Libraries
 
