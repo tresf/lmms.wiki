@@ -47,4 +47,8 @@ The following packages are required for building LMMS.  Since most modern deskto
 
 ---
 
+## Compilation
+!!Compilation steps here
 
+## Debugging
+!!Debugging steps here
