@@ -3,11 +3,11 @@
 The following packages are required for building LMMS.  Since most modern desktops offer these libraries through package repositories, a [Quickstart](#quickstart) guide is provided for most operating systems.
 
 ### Quickstart
- * Ubuntu
- * Debian
- * Fedora
- * openSUSE
- * Arch Linux
+ * [Ubuntu](ubuntu-dependencies)
+ * [Debian](debian-dependencies)
+ * [Fedora](fedora-dependencies)
+ * [openSUSE](opensuse-dependencies)
+ * [Arch Linux](arch-dependencies)
 
 ### Build Toolchain
 | Supported | Toolchain | Version | Notes | 
