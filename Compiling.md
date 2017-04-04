@@ -1,6 +1,23 @@
-# Dependencies
+## Dependencies
+
+### Build Toolchain
+| Supported | Toolchain | Version | Notes | 
+|-----------|-----------|---------|-------| 
+| ✅ | [`cmake`](https://cmake.org/) | [`2.8.9`](../blob/master/CMakeLists.txt#L1) |  `lmms>=master` |
+| ✅ | [`cmake`](https://cmake.org/) | [`2.8.7`](../blob/stable-1.2/CMakeLists.txt#L1) | `lmms<=stable-1.2` |
+| ✅ | [`cmake`](https://cmake.org/) | [`2.4.5`](../blob/stable-1.1/CMakeLists.txt#L1) | `lmms<=stable-1.1` |
+
+### Compiler
+| Supported | Compiler | Version |
+|-----------|----------|---------|
+| ✅ | [`gcc/g++`](http://gcc.gnu.org/) | `c++11` |
+| ✅ | [`clang`](http://gcc.gnu.org/) |  |
+| ✅ | [`mingw-w64`](https://sourceforge.net/projects/mingw-w64/) |  | 
+| ⛔️ | [`msvc++`](https://visualstudio.com/vs/cplusplus/) | Not yet supported |
 
 The following dependencies should be met before compiling:
+
+### Libraries
 
 | Required | Library | Version | Description | 
 |----------|---------|---------|-------------|
