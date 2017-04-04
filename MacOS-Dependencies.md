@@ -8,10 +8,11 @@
    ```
    > \*Alternately via Applications, Xcode, Xcode Preferences menu, Downloads tab, Command Line Tools, Install
 
-* [Homebrew](https://brew.sh/)
+* [Homebrew](https://brew.sh/)*
    ```bash
    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
    ```
+   > \*MacPorts will work as well
 
 * [Libraries](Compiling#libraries)
    ```bash
