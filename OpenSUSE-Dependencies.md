@@ -1,3 +1,7 @@
+## Qt5
+
+!!Add Qt5 package names
+
 ```bash
 zypper install libportaudio-devel fftw3-devel glibc-devel-32bit libsndfile-devel \
 libstdc++-devel-32bit libstdc++48-devel-32bit libstdc++6-devel-gcc6 \
