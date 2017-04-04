@@ -1,4 +1,5 @@
 ```bash
-zypper install libportaudio-devel fftw3-devel glibc-devel-32bit libsndfile-devel libstdc++-devel-32bit \
-libstdc++48-devel-32bit libstdc++6-devel-gcc6 libstdc++6-devel-gcc6-32bit gcc-32bit gcc-c++-32bit
+zypper install libportaudio-devel fftw3-devel glibc-devel-32bit libsndfile-devel \
+libstdc++-devel-32bit libstdc++48-devel-32bit libstdc++6-devel-gcc6 \
+libstdc++6-devel-gcc6-32bit gcc-32bit gcc-c++-32bit
 ```
