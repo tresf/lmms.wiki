@@ -15,7 +15,8 @@
 
 * [Libraries](../Compiling#libraries)
    ```bash
-   brew install cmake pkgconfig fftw libogg libvorbis libsndfile libsamplerate jack sdl stk portaudio node fltk qt55
+   brew install cmake pkgconfig fftw libogg libvorbis libsndfile libsamplerate jack sdl stk \
+   portaudio node fltk qt55
    ```
 
 
