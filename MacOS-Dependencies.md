@@ -12,7 +12,7 @@
    ```bash
    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
    ```
-   > \*MacPorts will work as well
+   > \*[MacPorts](https://macports.org/) will work as well
 
 * [Libraries](Compiling#libraries)
    ```bash
