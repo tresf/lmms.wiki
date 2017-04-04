@@ -14,3 +14,8 @@ libstk0-dev libfluidsynth-dev portaudio19-dev libfltk1.3-dev wine-dev \
 libxinerama-dev libxft-dev libgig-dev git qtbase5-dev qttools5-dev-tools \
 qttools5-dev
 ```
+
+On some 64-bit systems, you may also need to run
+```bash
+sudo apt-get install libc6-dev-i386 gcc-multilib g++-multilib
+```
