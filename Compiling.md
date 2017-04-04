@@ -1,8 +1,8 @@
 ## Dependencies
 
-The following packages are required for building LMMS.  Since most modern desktops offer these libraries through package repositories, a [Quickstart](#quickstart) guide is provided for most operating systems.
+The following packages are required for building LMMS.  Since most modern desktops offer these libraries through package repositories, a [Quickstart](#dependency-quickstart) guide is provided for most operating systems.
 
-### Quickstart
+### Dependency Quickstart
 #### Disclaimer
 Each platform implies a [compiler](#compiler), selected based on popularity.<br>
 These will also install [`wine`](#libraries), when available.
