@@ -9,7 +9,7 @@ The following dependencies should be met before compiling:
 | ✅  | [`libsndfile`](http://www.mega-nerd.com/libsndfile/) |  | Reading and writing sound files |
 | ✅ | [`fftw3`](http://www.fftw.org/) | | Fast fourier transform computing library |
 |   | [`libvorbis`](http://xiph.org/vorbis/) | | Audio encoding library |
-|   | [`libsamplerate`](http://www.mega-nerd.com/SRC/) | `>=0.1.7` | |
+|   | [`libsamplerate`](http://www.mega-nerd.com/SRC/) | `>=0.1.7` | Audio sample rate converter |
 |   | [`libogg`](http://xiph.org/ogg/) | | Multimedia container format |
 |   | [`wine`](http://www.winehq.org/) | | Windows-on-Unix |
 |   | [`libstk`](http://ccrma.stanford.edu/software/stk/) | | Signal processing and algorithmic synthesis library |
