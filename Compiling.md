@@ -3,6 +3,10 @@
 The following packages are required for building LMMS.  Since most modern desktops offer these libraries through package repositories, a [Quickstart](#quickstart) guide is provided for most operating systems.
 
 ### Quickstart
+#### Disclaimer
+Each platform implies a [compiler](#compiler), selected based on popularity.<br>
+These will also install [`wine`](#libraries), when available.
+
  * [Ubuntu](ubuntu-dependencies)
  * [Debian](debian-dependencies)
  * [Fedora](fedora-dependencies)
@@ -10,6 +14,7 @@ The following packages are required for building LMMS.  Since most modern deskto
  * [Arch Linux](arch-dependencies)
  * [macOS](macos-dependencies)
  * [Windows](windows-dependencies)
+ * [+ add another](Compiling/_edit)
 
 ### Build Toolchain
 | Supported | Toolchain | Version | Notes | 
@@ -37,7 +42,7 @@ The following packages are required for building LMMS.  Since most modern deskto
 |   | [`libvorbis`](http://xiph.org/vorbis/) | | Audio encoding library |
 |   | [`libsamplerate`](http://www.mega-nerd.com/SRC/) | `>=0.1.7` | Audio sample rate converter |
 |   | [`libogg`](http://xiph.org/ogg/) | | Multimedia container format |
-|   | [`wine`](http://www.winehq.org/) | | Windows-on-Unix |
+|   | [`wine`](http://www.winehq.org/) | | Windows-on-Unix (needed for VST support) |
 |   | [`libstk`](http://ccrma.stanford.edu/software/stk/) | | Signal processing and algorithmic synthesis library |
 |   | [`libfluidsynth`](http://fluidsynth.sourceforge.net/) | | SoundFont synthesis library |
 |   | [`fltk`](http://www.fltk.org/) |  | Lightweight GUI library (needed by ZynAddSubFX) |
