@@ -1,5 +1,14 @@
 ## Dependencies
 
+The following packages are required for building LMMS.  Since most modern desktops offer these libraries through package repositories, a [Quickstart](#quickstart) guide is provided for most operating systems.
+
+### Quickstart
+ * Ubuntu
+ * Debian
+ * Fedora
+ * openSUSE
+ * Arch Linux
+
 ### Build Toolchain
 | Supported | Toolchain | Version | Notes | 
 |-----------|-----------|---------|-------| 
@@ -14,8 +23,6 @@
 | ✅ | [`clang`](http://gcc.gnu.org/) |  |
 | ✅ | [`mingw-w64`](https://sourceforge.net/projects/mingw-w64/) |  | 
 | ⛔️ | [`msvc++`](https://visualstudio.com/vs/cplusplus/) | Not yet supported |
-
-The following dependencies should be met before compiling:
 
 ### Libraries
 
@@ -39,3 +46,8 @@ The following dependencies should be met before compiling:
 |   | [`libsoundio`](http://libsound.io/)|  | Audio interface library* |
 
    > \*One one or more required for audio playback
+
+
+---
+
+
