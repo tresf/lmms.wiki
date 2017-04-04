@@ -8,6 +8,8 @@ The following packages are required for building LMMS.  Since most modern deskto
  * [Fedora](fedora-dependencies)
  * [openSUSE](opensuse-dependencies)
  * [Arch Linux](arch-dependencies)
+ * [macOS](macos-dependencies)
+ * [Windows](windows-dependencies)
 
 ### Build Toolchain
 | Supported | Toolchain | Version | Notes | 
