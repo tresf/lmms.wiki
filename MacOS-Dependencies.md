@@ -13,7 +13,7 @@
    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
    ```
 
-* [Libraries](../Compiling#libraries)
+* [Libraries](Compiling#libraries)
    ```bash
    brew install cmake pkgconfig fftw libogg libvorbis libsndfile libsamplerate jack sdl \
    stk portaudio node fltk qt55
