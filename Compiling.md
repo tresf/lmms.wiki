@@ -14,7 +14,7 @@ These will also install [`wine`](#libraries), when available.
  * [Arch Linux](arch-dependencies)
  * [macOS](macos-dependencies)
  * [Windows](windows-dependencies)
- * [+ add another](Compiling/_edit)
+<br>[+ add another](foobar-dependencies)
 
 ### Build Toolchain
 | Supported | Toolchain | Version | Notes | 
