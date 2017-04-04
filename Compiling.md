@@ -4,8 +4,7 @@ The following packages are required for building LMMS.  Since most modern deskto
 
 ### Dependency Quickstart
 #### Disclaimer
-Each platform implies a [compiler](#compiler), selected based on popularity.<br>
-These will also install [`wine`](#libraries), when available.  Please adjust as needed.
+Each platform implies a [compiler](#compiler), selected based on popularity. These will also install [`wine`](#libraries), when available.  Please adjust as needed.
 
  * [Ubuntu](ubuntu-dependencies)
  * [Debian](debian-dependencies)
