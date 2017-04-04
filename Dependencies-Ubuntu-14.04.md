@@ -1,4 +1,3 @@
-# Ubuntu 14.04
 ## Qt4
 ```bash
 sudo apt-get install build-essential cmake libqt4-dev libsndfile1-dev libfftw3-dev \
