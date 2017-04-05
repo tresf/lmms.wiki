@@ -18,15 +18,12 @@
    > \*Alternately, you may use [MacPorts](https://macports.org/) instead.
 
 ## Qt5
-
-   Install libraries using [Homebrew](#homebrew)
    ```bash
    brew install cmake pkgconfig fftw libogg libvorbis libsndfile libsamplerate jack \
    sdl stk portaudio node fltk qt@5.5
    ```
 
 ## Qt4
-   Install libraries using [Homebrew](#homebrew)
    ```bash
    brew install cmake pkgconfig fftw libogg libvorbis libsndfile libsamplerate jack \
    sdl stk portaudio node fltk cartr/qt4/qt
