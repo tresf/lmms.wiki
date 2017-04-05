@@ -4,7 +4,7 @@
     * [Setup Basic Build Environment](#setup-basic-build-environment)
     * [Setup Remaining Dependencies](#setup-remaining-dependencies)
     * [Setup Additional Workarounds](#setup-additional-workarounds)
- * [**Cross-compiling on Linux**](#linux-cross-compile)
+ * [**Cross-compiling on Ubuntu**](#ubuntu-cross-compile)
     * [Setup Ubuntu PPA Mirrors](#setup-ppa)
     * [Setup 32-bit Dependencies](#32-bit)
     * [Setup 64-bit Dependencies](#64-bit)
@@ -75,7 +75,7 @@ mklink /d %SystemDrive%\home %SystemDrive%\msys64\home
 
 ---
 
-## Linux Cross Compile
+## Ubuntu Cross Compile
 
 ### Setup PPA
 ```bash
