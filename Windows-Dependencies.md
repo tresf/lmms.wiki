@@ -57,7 +57,7 @@ sudo apt-get install mingw32-x-qt mingw64-x-qt
 ---
 
 ## Windows OS
-Configure a `mingw-w64` environment in Windows using [`msys2`](https://msys2.github.io/).
+Configure a `mingw-w64` environment in Windows using [`msys2`](https://msys2.github.io/) from Start Menu
 
 ### Setup Shell
 
@@ -74,7 +74,7 @@ pacman --needed -S bash pacman pacman-mirrors msys2-runtime
 ```
 
 ### Setup Basic Build Environment
-Using `msys2`
+Using `msys2` from Start Menu
 
 ```bash
 # Fetch list of outdated packages
