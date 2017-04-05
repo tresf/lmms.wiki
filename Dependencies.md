@@ -1,3 +1,7 @@
+## Dependencies
+
+The following packages are required for building LMMS.  Since most modern desktops offer these libraries through package repositories, a [Dependency Quickstart](compile#dependency-quickstart) guide is provided for most common operating systems.
+
 ### Build Toolchain
 | Supported | Toolchain | Version | Notes | 
 |-----------|-----------|---------|-------| 
