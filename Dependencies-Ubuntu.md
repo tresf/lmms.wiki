@@ -1,3 +1,5 @@
+For cross-compiling, please see [Windows Dependencies](dependencies-windows)
+
 ## Qt5
 ```bash
 sudo apt-get install build-essential cmake libsndfile1-dev libfftw3-dev \
