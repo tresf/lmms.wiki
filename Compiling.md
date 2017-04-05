@@ -49,7 +49,7 @@ Each platform requires a [compiler](#compiler) and several [libraries](#librarie
 
 | Ubuntu | Debian | Fedora | openSUSE | Arch | macOS | Windows |
 |--------|--------|--------|----------|------|-------|---------|
-| [Qt5](dependencies-ubuntu#qt5) [Qt4](dependencies-ubuntu#qt4) | [Qt4](dependencies-debian#qt4) | [Missing](dependencies-fedora) | [Qt5](dependencies-opensuse) | [Qt5](dependencies-arch) | [Qt5](dependencies-macos#qt5) [Qt4](dependencies#qt4-macos) | [crosscompile](dependencies-windows#ubuntu-cross-compile) [Qt4](dependencies-windows#windows-os) |
+| [Qt5](dependencies-ubuntu#qt5), [Qt4](dependencies-ubuntu#qt4) | [Qt4](dependencies-debian#qt4) | [Missing](dependencies-fedora) | [Qt5](dependencies-opensuse) | [Qt5](dependencies-arch) | [Qt5](dependencies-macos#qt5), [Qt4](dependencies#qt4-macos) | [crosscompile](dependencies-windows#ubuntu-cross-compile), [Qt4](dependencies-windows#windows-os) |
 
 &nbsp;&nbsp;&nbsp; ... platform missing?  Add it [here](Dependencies-FooBar).
 
