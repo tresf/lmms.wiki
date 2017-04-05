@@ -8,6 +8,7 @@
     * [Setup Ubuntu PPA Mirrors](#setup-ppa)
     * [Setup 32-bit Dependencies](#32-bit)
     * [Setup 64-bit Dependencies](#64-bit)
+    * [Setup Qt4 (Optional)](#qt4)
 
 ---
 
