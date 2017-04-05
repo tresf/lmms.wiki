@@ -1,6 +1,8 @@
-## Dependency Quickstart*
-[Ubuntu](ubuntu-dependencies) | [Debian](debian-dependencies) | [!!Fedora](fedora-dependencies) | [openSUSE](opensuse-dependencies) | [Arch Linux](arch-dependencies) | [macOS](macos-dependencies) | [!!Windows](windows-dependencies) | [+ add another](FooBar-Dependencies)
-> \*Each platform implies a [compiler](#compiler), selected based on popularity. These will also install [`wine`](#libraries), when available.  Please adjust as needed.
+## Dependency Quickstart
+Each platform implies a [compiler](Dependencies#compiler), selected based on popularity. These will also install [`wine`](Dependencies#libraries), when available.  Please adjust as needed.
+
+[Ubuntu](ubuntu-dependencies) | [Debian](debian-dependencies) | [!!Fedora](fedora-dependencies) | [openSUSE](opensuse-dependencies) | [Arch Linux](arch-dependencies) | [macOS](macos-dependencies) | [Windows](windows-dependencies) | [+ add another](FooBar-Dependencies)
+
 
 For a detailed list of dependencies and versions [click here](Dependencies).
 
