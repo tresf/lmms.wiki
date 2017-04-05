@@ -12,6 +12,7 @@
 ---
 
 ## Ubuntu Cross Compile
+Configure a `mingw-w64` cross-compilation environment for building Windows binaries in Ubuntu.
 
 ### Setup PPA
 ```bash
@@ -51,6 +52,7 @@ sudo apt-get install mingw32-x-qt mingw64-x-qt
 ---
 
 ## Windows OS
+Configure a `mingw-w64` environment in Windows using [`msys2`](https://msys2.github.io/).
 
 ### Setup Shell
 
