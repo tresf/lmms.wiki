@@ -1,19 +1,17 @@
 ## Dependencies
 
 ### Quick Start
-Each platform requires a [compiler](Dependencies#compiler).  We've selected the most common settings including [`wine`](Dependencies#libraries), when available.
+Each platform requires a [compiler](Dependencies#compiler) and several [libraries](Dependencies#libraries).  We've selected the most common settings for you.
 
 * [Ubuntu](ubuntu-dependencies) | [Debian](debian-dependencies) | [!!Fedora](fedora-dependencies) | [openSUSE](opensuse-dependencies) | [Arch Linux](arch-dependencies) | [macOS](macos-dependencies) | [Windows](windows-dependencies)
-* ... is your OS missing?  Add it [here](FooBar-dependencies).
-
-### Manually Install
-
-If you'd prefer to fetch library dependencies yourself, [click here for a comprehensive listing of all required libraries and versions](Dependencies).
+* ... is your OS missing?  Add it [here](FooBar-dependencies).<br>
+* ... prefer to fetch library dependencies yourself? View them [here](Dependencies).
 
 ---
 
 ## Compilation
-!!Compilation steps here
+1. First, download the source using git or manually
+
 
 ## Debugging
 !!Debugging steps here
