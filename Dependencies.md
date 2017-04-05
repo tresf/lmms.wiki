@@ -21,8 +21,8 @@ The following packages are required for building.  Since most desktops offer the
 
 | Required | Library | Version | Description | 
 |----------|---------|---------|-------------|
-| ✔️ | [`Qt4`](http://qt.io) | `>=4.3.0` | Qt framework with devel-files (4.4.x recommended) | 
-| ✔️ | [`Qt5`](http://qt.io) | `>=5.0.0` | Replaces Qt4, see [Using Qt5](#using-qt5) below. |
+| ✔️ | [`Qt5`](http://qt.io) | `>=5.0.0` | Recommended over Qt4, see [Using Qt5](#using-qt5) below. |
+| ✔️ | [`Qt4`](http://qt.io) | `>=4.3.0` | Optional instead of Qt5, `>=4.4.x` recommended | 
 | ✔️ | [`libsndfile`](http://www.mega-nerd.com/libsndfile/) |  | Reading and writing sound files |
 | ✔️ | [`fftw3`](http://www.fftw.org/) | | Fast fourier transform computing library |
 |   | [`libvorbis`](http://xiph.org/vorbis/) | | Audio encoding library |
