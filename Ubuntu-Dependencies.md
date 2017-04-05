@@ -16,9 +16,12 @@ libxinerama-dev libxft-dev libgig-dev git libqt4-dev
 ```
 
 ## Troubleshooting
-On some 64-bit systems, you may also need to run*
+### winegcc: g++ failed
+On some 64-bit systems, you may also need to run
 ```bash
+# fixes compilation terminated. winegcc: g++ failed
 sudo apt-get install libc6-dev-i386 gcc-multilib g++-multilib
 ```
 
-> \*Fixes `compilation terminated. winegcc: g++ failed`
+### ia32-libs
+Older environments may complain that `ia32-libs` package has been removed.  See [this page](http://askubuntu.com/a/107249/412004) for more information.
