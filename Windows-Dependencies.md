@@ -11,7 +11,7 @@
 
 ---
 
-# Windows OS
+## Windows OS
 
 ### Setup Shell
 
@@ -74,7 +74,7 @@ mklink /d %SystemDrive%\home %SystemDrive%\msys64\home
 
 ---
 
-# Linux Cross Compile
+## Linux Cross Compile
 
 ### Setup PPA
 ```bash
