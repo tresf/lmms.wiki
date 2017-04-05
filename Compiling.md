@@ -51,8 +51,7 @@ Each platform requires a [compiler](#compiler) and several [libraries](#librarie
 |--------|--------|--------|----------|------|-------|---------|
 | [Qt5](ubuntu-dependencies#qt5) \| [Qt4](ubuntu-dependencies#qt4) | [Qt4](debian-dependencies#qt4) | [Missing](fedora-dependencies) | [Qt5](opensuse-dependencies) | [Qt5](arch-dependencies) | [Qt5](macos-dependencies) | [Qt5-Lin](windows-dependencies) \| [Qt5-Win](windows-dependencies) |
 
-* ... platform missing?  Add it [here](FooBar-dependencies).
-* ... prefer to fetch library dependencies manually, click [here](Dependencies).
+&nbsp;&nbsp;&nbsp; ... platform missing?  Add it [here](FooBar-dependencies).
 
 ## Compilation
 1. !!Fetch code
