@@ -5,4 +5,4 @@
 
 ## Artwork Corrupted
 * If LMMS was installed successfully but the artwork displays artifacts, you may have an older LMMS theme selected in the settings. Themes cannot be used between releases.  A `1.0.x` theme will not work with `1.1.x`, etc.
-* You may reset the LMMS theme by renaming `~/.lmmsrc.xml` or setting the theme to blank using Preferences, Directories, Theme Directory.  See [#1187](../issues/1187).
+* You may reset the LMMS theme by renaming `~/.lmmsrc.xml` or setting the theme to blank using Preferences, Directories, Theme Directory.  See also issue [#1187](../issues/1187).
