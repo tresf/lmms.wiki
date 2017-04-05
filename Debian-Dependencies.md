@@ -15,7 +15,14 @@ sudo apt-get install wine32-tools
 ## Troubleshooting
 
 ### wine-dev
-If VST fails to locate `wine-dev`, append `-DWINE_LIBRARY=/usr/lib/i386-linux-gnu/libwine.so`.
+* If VST fails to locate `wine-dev`, append the following to your cmake command
+   ```cmake
+   -DWINE_LIBRARY=/usr/lib/i386-linux-gnu/libwine.so
+   ```
 
 ### 32-bit VST
-To enable VST support on non-i386 systems, append `-DWANT_VST_NOWINE=1`.  A separately compiled i386 `RemoteVstPlugin` is needed.
+* To enable VST support on non-i386 systems, append the following to your cmake command
+   ```cmake
+   -DWANT_VST_NOWINE=True
+   ```
+* A separately i386 `RemoteVstPlugin` must be manually compiled and deployed to the install directory.
