@@ -1,5 +1,5 @@
 ## Background
- * The `mingw-w64` cross-compiler is required for building a Windows binary
+ * The `mingw-w64` cross-compiler is required for building a Windows binary, even on Windows.
  * Cross-compiled dependencies are available via [Ubuntu PPA](#setup-ppa), or may be [compiled using a helper script](#setup-remaining-dependencies)
 
 ## Contents
