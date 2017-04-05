@@ -3,7 +3,7 @@
     * [Setup Shell](#setup-shell)
     * [Setup Basic Build Environment](#setup-basic-build-environment)
     * [Setup Remaining Dependencies](#setup-remaining-dependencies)
-    * [Setup Additional Workarounds](#additional-workarounds)
+    * [Setup Additional Workarounds](#setup-additional-workarounds)
  * [**Cross-compiling on Linux**](#linux-cross-compile)
     * [Setup Ubuntu PPA Mirrors](#setup-ppa)
     * [Setup 32-bit Dependencies](#32-bit)
@@ -62,7 +62,7 @@ wget https://raw.githubusercontent.com/lmms/lmms/master/cmake/msys/msys_helper.s
 # There will be warnings during library compilations, please ignore
 ```
 
-### Additional Workarounds
+### Setup Additional Workarounds
 From `cmd.exe`, as Administrator
 ```bash
 # Create symlinks, moc.exe work-around
