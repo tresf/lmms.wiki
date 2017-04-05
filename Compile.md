@@ -19,7 +19,7 @@ The following packages are required for building LMMS.  Since most modern deskto
 | ✔️ | [`gcc/g++`](http://gcc.gnu.org/) | `c++11` |
 | ✔️ | [`clang`](http://gcc.gnu.org/) |  |
 | ✔️ | [`mingw-w64`](https://sourceforge.net/projects/mingw-w64/) |  | 
-|     | [`msvc++`](https://visualstudio.com/vs/cplusplus/) | Not yet supported |
+| ✖️ | [`msvc++`](https://visualstudio.com/vs/cplusplus/) | Not yet supported |
 
 ### Libraries
 
