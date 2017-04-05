@@ -25,9 +25,9 @@ The following packages are required for building LMMS.  Since most modern deskto
 
 | Required | Library | Version | Description | 
 |----------|---------|---------|-------------|
-| ✔️  | [`Qt4`](http://qt.io) | `>=4.3.0` | Qt framework with devel-files (4.4.x recommended) | 
-| ✔️  | [`Qt5`](http://qt.io) | `>=5.0.0` | Replaces Qt4, see [Using Qt5](#using-qt5) below. |
-| ✔️  | [`libsndfile`](http://www.mega-nerd.com/libsndfile/) |  | Reading and writing sound files |
+| ✔️ | [`Qt4`](http://qt.io) | `>=4.3.0` | Qt framework with devel-files (4.4.x recommended) | 
+| ✔️ | [`Qt5`](http://qt.io) | `>=5.0.0` | Replaces Qt4, see [Using Qt5](#using-qt5) below. |
+| ✔️ | [`libsndfile`](http://www.mega-nerd.com/libsndfile/) |  | Reading and writing sound files |
 | ✔️ | [`fftw3`](http://www.fftw.org/) | | Fast fourier transform computing library |
 |   | [`libvorbis`](http://xiph.org/vorbis/) | | Audio encoding library |
 |   | [`libsamplerate`](http://www.mega-nerd.com/SRC/) | `>=0.1.7` | Audio sample rate converter |
