@@ -9,26 +9,26 @@ The following packages are required for building LMMS.  Since most modern deskto
 ### Build Toolchain
 | Supported | Toolchain | Version | Notes | 
 |-----------|-----------|---------|-------| 
-| ✅ | [`cmake`](https://cmake.org/) | [`2.8.9`](../blob/master/CMakeLists.txt#L1) |  [`lmms>=master`](../tree/master) |
-| ☑️ | [`cmake`](https://cmake.org/) | [`2.8.7`](../blob/stable-1.2/CMakeLists.txt#L1) | [`lmms<=stable-1.2`](../tree/stable-1.2) |
-| ☑️ | [`cmake`](https://cmake.org/) | [`2.4.5`](../blob/stable-1.1/CMakeLists.txt#L1) | [`lmms<=stable-1.1`](../tree/stable-1.1) |
+| ✔️ | [`cmake`](https://cmake.org/) | [`2.8.9`](../blob/master/CMakeLists.txt#L1) |  [`lmms>=master`](../tree/master) |
+| ✔️ | [`cmake`](https://cmake.org/) | [`2.8.7`](../blob/stable-1.2/CMakeLists.txt#L1) | [`lmms<=stable-1.2`](../tree/stable-1.2) |
+| ✔️ | [`cmake`](https://cmake.org/) | [`2.4.5`](../blob/stable-1.1/CMakeLists.txt#L1) | [`lmms<=stable-1.1`](../tree/stable-1.1) |
 
 ### Compiler
 | Supported | Compiler | Version |
 |-----------|----------|---------|
-| ✅ | [`gcc/g++`](http://gcc.gnu.org/) | `c++11` |
-| ✅ | [`clang`](http://gcc.gnu.org/) |  |
-| ✅ | [`mingw-w64`](https://sourceforge.net/projects/mingw-w64/) |  | 
+| ✔️ | [`gcc/g++`](http://gcc.gnu.org/) | `c++11` |
+| ✔️ | [`clang`](http://gcc.gnu.org/) |  |
+| ✔️ | [`mingw-w64`](https://sourceforge.net/projects/mingw-w64/) |  | 
 |     | [`msvc++`](https://visualstudio.com/vs/cplusplus/) | Not yet supported |
 
 ### Libraries
 
 | Required | Library | Version | Description | 
 |----------|---------|---------|-------------|
-| ✅  | [`Qt4`](http://qt.io) | `>=4.3.0` | Qt framework with devel-files (4.4.x recommended) | 
-| ☑️  | [`Qt5`](http://qt.io) | `>=5.0.0` | Replaces Qt4, see [Using Qt5](#using-qt5) below. |
-| ✅  | [`libsndfile`](http://www.mega-nerd.com/libsndfile/) |  | Reading and writing sound files |
-| ✅ | [`fftw3`](http://www.fftw.org/) | | Fast fourier transform computing library |
+| ✔️  | [`Qt4`](http://qt.io) | `>=4.3.0` | Qt framework with devel-files (4.4.x recommended) | 
+| ✔️  | [`Qt5`](http://qt.io) | `>=5.0.0` | Replaces Qt4, see [Using Qt5](#using-qt5) below. |
+| ✔️  | [`libsndfile`](http://www.mega-nerd.com/libsndfile/) |  | Reading and writing sound files |
+| ✔️ | [`fftw3`](http://www.fftw.org/) | | Fast fourier transform computing library |
 |   | [`libvorbis`](http://xiph.org/vorbis/) | | Audio encoding library |
 |   | [`libsamplerate`](http://www.mega-nerd.com/SRC/) | `>=0.1.7` | Audio sample rate converter |
 |   | [`libogg`](http://xiph.org/ogg/) | | Multimedia container format |
