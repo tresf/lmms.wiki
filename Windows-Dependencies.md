@@ -1,15 +1,51 @@
 ## Contents
- * [**Compiling on Windows OS**](#windows-os)
-    * [Setup Shell](#setup-shell)
-    * [Setup Basic Build Environment](#setup-basic-build-environment)
-    * [Setup Remaining Dependencies](#setup-remaining-dependencies)
-    * [Setup Additional Workarounds](#setup-additional-workarounds)
  * [**Cross-compiling on Ubuntu**](#ubuntu-cross-compile)
     * [Setup Ubuntu PPA Mirrors](#setup-ppa)
     * [Setup 32-bit Dependencies](#32-bit)
     * [Setup 64-bit Dependencies](#64-bit)
     * [Setup Qt4 (Optional)](#qt4)
+ * [**Compiling on Windows OS**](#windows-os)
+    * [Setup Shell](#setup-shell)
+    * [Setup Basic Build Environment](#setup-basic-build-environment)
+    * [Setup Remaining Dependencies](#setup-remaining-dependencies)
+    * [Setup Additional Workarounds](#setup-additional-workarounds)
+---
 
+## Ubuntu Cross Compile
+
+### Setup PPA
+```bash
+# For Ubuntu 12.04 "Precise"
+sudo add-apt-repository ppa:tobydox/mingw-x-precise
+
+# For Ubuntu 14.04 "Trusty"
+sudo add-apt-repository ppa:tobydox/mingw-x-trusty
+```
+
+### 32-bit
+```
+sudo apt-get install mingw32-x-sdl mingw32-x-libvorbis \
+mingw32-x-fluidsynth mingw32-x-stk mingw32-x-glib2 mingw32-x-portaudio \
+mingw32-x-libsndfile mingw32-x-fftw mingw32-x-flac mingw32-x-fltk \
+mingw32-x-libgig mingw32-x-libsamplerate mingw32-x-pkgconfig \
+mingw32-x-binutils mingw32-x-gcc mingw32-x-runtime mingw32-x-qt5base
+```
+
+### 64-bit
+```
+sudo apt-get install mingw64-x-sdl mingw64-x-libvorbis \
+mingw64-x-fluidsynth mingw64-x-stk mingw64-x-glib2 mingw64-x-portaudio \
+mingw64-x-libsndfile mingw64-x-fftw mingw64-x-flac mingw64-x-fltk \
+mingw64-x-libgig mingw64-x-libsamplerate mingw64-x-pkgconfig \
+mingw64-x-binutils mingw64-x-gcc mingw64-x-runtime mingw64-x-libsoundio \
+mingw64-x-qt5base
+```
+
+### Qt4
+If Qt4 is required
+```
+sudo apt-get install mingw32-x-qt mingw64-x-qt
+```
 ---
 
 ## Windows OS
@@ -71,42 +107,4 @@ From `cmd.exe`, as Administrator
 mklink /d %SystemDrive%\mingw64 %SystemDrive%\msys64\mingw64
 mklink /d %SystemDrive%\mingw32 %SystemDrive%\msys64\mingw32
 mklink /d %SystemDrive%\home %SystemDrive%\msys64\home
-```
-
----
-
-## Ubuntu Cross Compile
-
-### Setup PPA
-```bash
-# For Ubuntu 12.04 "Precise"
-sudo add-apt-repository ppa:tobydox/mingw-x-precise
-
-# For Ubuntu 14.04 "Trusty"
-sudo add-apt-repository ppa:tobydox/mingw-x-trusty
-```
-
-### 32-bit
-```
-sudo apt-get install mingw32-x-sdl mingw32-x-libvorbis \
-mingw32-x-fluidsynth mingw32-x-stk mingw32-x-glib2 mingw32-x-portaudio \
-mingw32-x-libsndfile mingw32-x-fftw mingw32-x-flac mingw32-x-fltk \
-mingw32-x-libgig mingw32-x-libsamplerate mingw32-x-pkgconfig \
-mingw32-x-binutils mingw32-x-gcc mingw32-x-runtime mingw32-x-qt5base
-```
-
-### 64-bit
-```
-sudo apt-get install mingw64-x-sdl mingw64-x-libvorbis \
-mingw64-x-fluidsynth mingw64-x-stk mingw64-x-glib2 mingw64-x-portaudio \
-mingw64-x-libsndfile mingw64-x-fftw mingw64-x-flac mingw64-x-fltk \
-mingw64-x-libgig mingw64-x-libsamplerate mingw64-x-pkgconfig \
-mingw64-x-binutils mingw64-x-gcc mingw64-x-runtime mingw64-x-libsoundio \
-mingw64-x-qt5base
-```
-
-### Qt4
-If Qt4 is required
-```
-sudo apt-get install mingw32-x-qt mingw64-x-qt
 ```
