@@ -1,7 +1,7 @@
 
 ## Dependencies
 
-The following packages are required for building.  Since most desktops offer these libraries through package repositories, we recommend using the [Dependency Quickstart](compiling#dependency-quickstart) for most purposes.
+The following packages are required for building.  Since most desktops offer these libraries through package repositories, we recommend using the [Dependency Quickstart](#dependencies-quickstart) for most purposes.
 
 ### Build Toolchain
 | Supported | Toolchain | Version | Notes | 
@@ -44,7 +44,7 @@ The following packages are required for building.  Since most desktops offer the
 
 ---
 
-## Dependency Quickstart
+## Dependencies Quickstart
 Each platform requires a [compiler](#compiler) and several [libraries](#libraries).  We've selected the most common settings for you.
 
 * [Ubuntu](ubuntu-dependencies) | [Debian](debian-dependencies) | [!!Fedora](fedora-dependencies) | [!!openSUSE](opensuse-dependencies) | [Arch Linux](arch-dependencies) | [macOS](macos-dependencies) | [Windows](windows-dependencies)
