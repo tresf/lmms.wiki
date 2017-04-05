@@ -23,6 +23,7 @@ sudo add-apt-repository ppa:tobydox/mingw-x-trusty
 ```
 
 ### 32-bit
+Using Qt5 (lmms>=1.2.0)
 ```
 sudo apt-get install mingw32-x-sdl mingw32-x-libvorbis \
 mingw32-x-fluidsynth mingw32-x-stk mingw32-x-glib2 mingw32-x-portaudio \
@@ -32,6 +33,7 @@ mingw32-x-binutils mingw32-x-gcc mingw32-x-runtime mingw32-x-qt5base
 ```
 
 ### 64-bit
+Using Qt5 (lmms>=1.2.0)
 ```
 sudo apt-get install mingw64-x-sdl mingw64-x-libvorbis \
 mingw64-x-fluidsynth mingw64-x-stk mingw64-x-glib2 mingw64-x-portaudio \
