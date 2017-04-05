@@ -47,7 +47,10 @@ The following packages are required for building.  Since most desktops offer the
 ## Dependencies Quickstart
 Each platform requires a [compiler](#compiler) and several [libraries](#libraries).  We've selected the most common settings for you.
 
-* [Ubuntu](ubuntu-dependencies) | [Debian](debian-dependencies) | [!!Fedora](fedora-dependencies) | [!!openSUSE](opensuse-dependencies) | [Arch Linux](arch-dependencies) | [macOS](macos-dependencies) | [Windows](windows-dependencies)
+| Ubuntu | Debian | Fedora | openSUSE | Arch | macOS | Windows |
+|--------|--------|--------|----------|------|-------|---------|
+| [Qt5](ubuntu-dependencies#qt5) \| [Qt4](ubuntu-dependencies#qt4) | [Qt4](debian-dependencies#qt4) | [Missing](fedora-dependencies) | [Qt5](opensuse-dependencies) | [Qt5](arch-dependencies) | [Qt5](macos-dependencies) | [Qt5-Lin](windows-dependencies) \| [Qt5-Win](windows-dependencies) |
+
 * ... platform missing?  Add it [here](FooBar-dependencies).
 * ... prefer to fetch library dependencies manually, click [here](Dependencies).
 
