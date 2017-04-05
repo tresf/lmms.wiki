@@ -1,11 +1,13 @@
-## Dependency Quickstart
-Each platform implies a [compiler](Dependencies#compiler), selected based on popularity. These will also install [`wine`](Dependencies#libraries), when available.  Please adjust as needed.
+## Dependencies
 
-**Choose your platform**
-[Ubuntu](ubuntu-dependencies) | [Debian](debian-dependencies) | [!!Fedora](fedora-dependencies) | [openSUSE](opensuse-dependencies) | [Arch Linux](arch-dependencies) | [macOS](macos-dependencies) | [Windows](windows-dependencies) | [+ add another](FooBar-Dependencies)
+### Quick Start
+Each platform requires a [compiler](Dependencies#compiler).  We've selected the most common settings based on platform as well as [`wine`](Dependencies#libraries), when available.  Please adjust as needed.
 
+[Ubuntu](ubuntu-dependencies) | [Debian](debian-dependencies) | [!!Fedora](fedora-dependencies) | [openSUSE](opensuse-dependencies) | [Arch Linux](arch-dependencies) | [macOS](macos-dependencies) | [Windows](windows-dependencies) | [+add another](FooBar-Dependencies)
 
-For a detailed list of dependencies and versions [click here](Dependencies).
+### Manually Install
+
+If you'd prefer to fetch library dependencies yourself, [click here](Dependencies) for a comprehensive listing.
 
 ---
 
