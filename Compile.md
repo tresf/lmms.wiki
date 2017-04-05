@@ -1,7 +1,7 @@
 ## Dependencies
 
 ### Quick Start
-Each platform requires a [compiler](Dependencies#compiler).  We've selected the most common settings based on platform as well as [`wine`](Dependencies#libraries), when available.  Please adjust as needed.
+Each platform requires a [compiler](Dependencies#compiler).  We've selected the most common settings including [`wine`](Dependencies#libraries), when available.  Please adjust as needed.
 
 [Ubuntu](ubuntu-dependencies) | [Debian](debian-dependencies) | [!!Fedora](fedora-dependencies) | [openSUSE](opensuse-dependencies) | [Arch Linux](arch-dependencies) | [macOS](macos-dependencies) | [Windows](windows-dependencies)
 
