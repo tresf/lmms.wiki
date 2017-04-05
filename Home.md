@@ -1,6 +1,6 @@
 ## Getting Started
 
- * [[Cloning the source code]]  
+ * [[Cloning the source code]]
  * [[Compiling]]  
  * [[FAQ]]
 
