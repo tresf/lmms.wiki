@@ -1,6 +1,6 @@
 ## Dependencies
 
-The following packages are required for building.  Since most desktops offer these libraries through package repositories, we recommend using the [Dependency Quickstart](compile#dependency-quickstart) for most purposes.
+The following packages are required for building.  Since most desktops offer these libraries through package repositories, we recommend using the [Dependency Quickstart](compiling#dependency-quickstart) for most purposes.
 
 ### Build Toolchain
 | Supported | Toolchain | Version | Notes | 
