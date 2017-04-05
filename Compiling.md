@@ -8,7 +8,8 @@ Each platform requires a [compiler](Dependencies#compiler) and several [librarie
 ---
 
 ## Compilation
-1. First, download the source using git or manually
+1. !!Fetch code
+2. !!Compile
 
 
 ## Debugging
