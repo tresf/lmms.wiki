@@ -5,11 +5,11 @@ Each platform requires a [compiler](Dependencies#compiler).  We've selected the 
 
 [Ubuntu](ubuntu-dependencies) | [Debian](debian-dependencies) | [!!Fedora](fedora-dependencies) | [openSUSE](opensuse-dependencies) | [Arch Linux](arch-dependencies) | [macOS](macos-dependencies) | [Windows](windows-dependencies)
 
-Is your OS missing?  Add it [here](FooBar-Dependencies)
+> Is your OS missing?  Add it [here](FooBar-Dependencies)
 
 ### Manually Install
 
-If you'd prefer to fetch library dependencies yourself, [click here](Dependencies) for a comprehensive listing.
+If you'd prefer to fetch library dependencies yourself, [click here for a comprehensive listing of all required libraries and versions](Dependencies).
 
 ---
 
