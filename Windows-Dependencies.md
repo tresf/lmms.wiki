@@ -86,7 +86,7 @@ pacman -S git pkgconfig make cmake wget p7zip gzip tar binutils mingw-w64-x86_64
 ```
 
 ### Setup Remaining Dependencies
-Using `Mingw-w64` from Start Menu.
+Using `Mingw-w64` from Start Menu
 
 ```bash
 # Download msys_helper.sh helper script
@@ -104,7 +104,7 @@ wget https://raw.githubusercontent.com/lmms/lmms/master/cmake/msys/msys_helper.s
 ```
 
 ### Setup Additional Workarounds
-From `cmd.exe`, as Administrator.
+From `cmd.exe`, as Administrator
 ```bash
 # Create symlinks, moc.exe work-around
 # - Adjust paths if msys2 was installed in non-standard location
