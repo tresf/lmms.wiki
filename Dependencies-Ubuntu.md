@@ -1,4 +1,4 @@
-For cross-compiling, please see [Windows Dependencies](dependencies-windows)
+For cross-compiling Windows binaries on Linux, please see [Windows Dependencies](dependencies-windows)
 
 ## Qt5
 ```bash
