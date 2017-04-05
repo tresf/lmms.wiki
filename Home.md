@@ -15,6 +15,8 @@
  * [[Guidelines on coding style|Coding Conventions]]  
  * [[Plugin development]]  
  * [[Submitting a patch]]
+ * [[Core Architecture|LMMS Architecture]]  
+ * [[Unit Testing]]
 
 ## Contact Us
 
