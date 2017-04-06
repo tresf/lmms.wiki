@@ -67,6 +67,8 @@ The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration
 > \* When provided on command line, all [options](#build-options) must be prefixed with `-D`, e.g<br>
 > `cmake -DCMAKE_BUILD_TYPE=Debug`
 
+&nbsp;&nbsp;&nbsp; ... still need help?  Ask on our [Discord chat server](https://discord.gg/5kSc32Z)
+
 ### CMake Quickstart
 1. Prepare `build` and optionally, the `target` directories
    ```bash
