@@ -179,5 +179,4 @@ Project administrators may wish to package a release to their personal github ac
 
 > Download statistics are available [here](https://api.github.com/repos/lmms/lmms/releases)
 
-All releases should be published with basic release notes, to publisher's discretion.
-
+All releases should be published with basic [release notes](https://github.com/LMMS/lmms/releases/tag/v1.1.0).
