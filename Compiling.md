@@ -142,7 +142,7 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 
 
 
-## Compilation
+## Compiling
 Assumes you've already [installed dependencies](#dependencies-quickstart) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).
 
    ```bash
