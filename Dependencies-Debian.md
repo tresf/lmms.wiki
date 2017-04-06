@@ -12,6 +12,9 @@ On Debian i386 systems, also run:
 sudo apt-get install wine32-tools
 ```
 
+&nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
+<br><!-- End Section--><br>
+
 ## Troubleshooting
 
 ### wine-dev
