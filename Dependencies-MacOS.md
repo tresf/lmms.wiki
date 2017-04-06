@@ -29,6 +29,9 @@
    sdl stk portaudio node fltk cartr/qt4/qt
    ```
 
+&nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
+<br><!-- End Section--><br>
+
 ## Troubleshooting
 
 &nbsp;&nbsp;&nbsp;...nothing here yet, want to [add something](dependencies-opensuse/_edit)?
