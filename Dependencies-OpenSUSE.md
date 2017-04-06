@@ -19,4 +19,4 @@ libgig-devel wine-devel wine-devel-32bit libqt4-devel
 
 ## Troubleshooting
 
-Nothing here yet, want to [add something](_edit)?
+Nothing here yet, want to [add something](./_edit)?
