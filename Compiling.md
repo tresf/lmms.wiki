@@ -15,7 +15,7 @@ Recommended.  Each platform requires a [compiler](#compiler) and several [librar
 &nbsp;&nbsp;&nbsp; ... platform missing?  Add it [here](Dependencies-FooBar).
 
 ### Dependencies Detailed
-For advanced users.
+Alternately, you may download and compile each dependency manually.  This is recommended for advanced users.
 
 #### Build Toolchain
 | Supported | Toolchain | Version | Notes | 
