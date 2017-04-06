@@ -43,7 +43,7 @@ The following packages are required for building.  Since most desktops offer the
    > \*One one or more required for audio playback
 
 
-## Dependencies Quickstart
+### Dependencies Quickstart
 Each platform requires a [compiler](#compiler) and several [libraries](#libraries).  We've selected the most common settings for you.
 
 | Ubuntu | Debian | Fedora | openSUSE | Arch | macOS | Windows |
