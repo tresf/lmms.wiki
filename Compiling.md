@@ -154,12 +154,16 @@ make package
 ```
 > Produces `lmms-1.2.0.123-win64.exe`, where `123` is the number of commits since stable release.
 
+Once completed, the release should be [published](#publishing-a-release) for others to download.
+
 #### MacOS Packaging
 
 Assumes you've already [installed dependencies](#dependencies-macos) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).
 ```bash
 make install && make dmg
 ```
+
+Once completed, the release should be [published](#publishing-a-release) for others to download.
 
 > Produces `lmms-1.2.0.123-mac10.11.dmg`, where `123` is the number of commits since stable release and `mac10.11` is the macOS version which the package was built on.
 
@@ -169,6 +173,8 @@ Experimental.  Assumes you've already [installed dependencies](#dependencies-qui
 ```bash
 make install && make makeself
 ```
+
+Once completed, the release should be [published](#publishing-a-release) for others to download.
 
 #### Publishing a Release
 
