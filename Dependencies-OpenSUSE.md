@@ -19,4 +19,4 @@ libgig-devel wine-devel wine-devel-32bit libqt4-devel
 
 ## Troubleshooting
 
-&nbsp;&nbsp;&nbsp;...Nothing here yet, want to [add something](./#/_edit)?
+&nbsp;&nbsp;&nbsp;...nothing here yet, want to [add something](dependencies-opensuse/_edit)?
