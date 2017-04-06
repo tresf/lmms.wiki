@@ -17,6 +17,9 @@ libstk0-dev libfluidsynth-dev portaudio19-dev libfltk1.3-dev wine-dev \
 libxinerama-dev libxft-dev libgig-dev git libqt4-dev 
 ```
 
+&nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
+<br><!-- End Section--><br>
+
 ## Troubleshooting
 ### winegcc: g++ failed
 On some 64-bit systems, you may also need to run
