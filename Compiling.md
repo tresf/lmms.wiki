@@ -63,7 +63,7 @@ Before preparing the build environment, you must have a copy of the source code*
 git clone -b master https://github.com/lmms/lmms
 ```
    > \* Advanced users may prefer to download a tarball instead: [zip](https://github.com/LMMS/lmms/archive/master.tar.gz) | [tarball](https://github.com/LMMS/lmms/archive/master.tar.gz)<br>
-   > \* All available [branch names e.g. `master`, `stable-1.2` click here](../branches)
+   > \* More branch names e.g. `stable-1.0`, `stable-1.1` [click here](../branches)
 
 For most users, this will create a folder `~/lmms` which can be used for building.  If you're already using `~/lmms` for samples you'll see `path 'lmms' already exists`, use an alternate location e.g. `~/Desktop` and try again.
 
