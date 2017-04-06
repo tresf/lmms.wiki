@@ -55,8 +55,9 @@ Each platform requires a [compiler](#compiler) and several [libraries](#librarie
 
 ## Compilation
 1. !!Fetch code
-2. !!Compile
-
+1. !!Minimalist plugins compile
+1. !!Complile with debug flags
+1. !!Full plugins compile
 
 ## Debugging
 !!Debugging steps here
