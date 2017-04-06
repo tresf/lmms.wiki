@@ -1,7 +1,9 @@
 
 ## Dependencies
 
-The following packages are required for building.  Since most desktops offer these libraries through package repositories, we recommend using the [Dependency Quickstart](#dependencies-quickstart) for most purposes.  If a package is not available for your platform, you may need to manually install.
+The following packages are required for building.  Since most desktops offer these libraries through package repositories, we recommend using the [Dependency Quickstart](#dependencies-quickstart) for most purposes.
+
+If a package is not available for your platform, you may need to manually install.
 
 ### Build Toolchain
 | Supported | Toolchain | Version | Notes | 
