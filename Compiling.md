@@ -152,7 +152,7 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 
 Compilation errors are usually attributed to missing packages, misconfigured system or specific compatibility problems.  Please jump to the appropriate troubleshooting guide:
 
-**Troubleshooting:** [Ubuntu](#dependencies-ubuntu#troubleshooting), [Debian](#dependencies-debian#troubleshooting), [Fedora](#dependencies-fedora#troubleshooting), [openSUSE](#dependencies-openSUSE#troubleshooting), [Arch](#dependencies-arch#troubleshooting), [macOS](#dependencies-macOS#troubleshooting), [Windows](#dependencies-windows#troubleshooting)
+**Troubleshooting:** [Ubuntu](dependencies-ubuntu#troubleshooting), [Debian](dependencies-debian#troubleshooting), [Fedora](dependencies-fedora#troubleshooting), [openSUSE](dependencies-openSUSE#troubleshooting), [Arch](dependencies-arch#troubleshooting), [macOS](dependencies-macOS#troubleshooting), [Windows](dependencies-windows#troubleshooting)
 
 
 <br><!-- End Section --><br>
