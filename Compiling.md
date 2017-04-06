@@ -56,7 +56,7 @@ Each platform requires a [compiler](#compiler) and several [libraries](#librarie
 The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration options](https://cmake.org/cmake/help/v3.0/manual/cmake-variables.7.html).  In addition, LMMS adds several options useful for building.  Below are a list of the most standard options.
 
 ### Build Options
-| Option | Description | Common Values |
+| Option* | Description | Common Values |
 |--------|-------------|-------|
 | [`CMAKE_INSTALL_PREFIX`](https://cmake.org/cmake/help/v3.0/variable/CMAKE_INSTALL_PREFIX.html) | Install to non-standard (non-root) location | `../install` |
 | [`CMAKE_BUILD_TYPE`](https://cmake.org/cmake/help/v3.0/variable/CMAKE_BUILD_TYPE.html) | Force build to include debugging or optimization symbols | `Release`, `Debug`, `RelWithDebInfo` |
@@ -65,9 +65,9 @@ The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration
 | [`WANT_SDL`, `WANT_SWH`, `WANT_VST`...](../blob/master/CMakeLists.txt) | Toggle on/off a library, dependency or feature | `ON`, `OFF` |
 
 > \* When provided on command line, all [options](build-options) must be prefixed with `-D`.  Example:
-   ```cmake
-   cmake -DCMAKE_BUILD_TYPE=Debug
-   ```
+> ```cmake
+> cmake -DCMAKE_BUILD_TYPE=Debug
+> ```
 
 
 ## Compilation
