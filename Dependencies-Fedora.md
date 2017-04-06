@@ -1,6 +1,6 @@
 # Qt5
-```
-sorry, this area is under construction
+```bash
+#sorry, this area is under construction
 ```
 
 &nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
