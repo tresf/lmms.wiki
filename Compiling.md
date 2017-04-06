@@ -186,7 +186,7 @@ Assumes you've already [installed dependencies](#dependencies-macos) and [cloned
 ```bash
 # from "lmms/build" directory
 make install     # builds the app bundle
-make dmg         # creates the disk image
+make dmg         # creates the disk image using appdmg
 open .           # optional: view in Finder
 
 ```
