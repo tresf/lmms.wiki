@@ -52,7 +52,7 @@ Each platform requires a [compiler](#compiler) and several [libraries](#librarie
 | [Qt5](dependencies-ubuntu#qt5), [Qt4](dependencies-ubuntu#qt4) | [Qt4](dependencies-debian#qt4) | [Missing](dependencies-fedora) | [Qt5](dependencies-opensuse#qt5), [Qt4](dependencies-opensuse#qt4) | [Qt5](dependencies-arch) | [Qt5](dependencies-macos#qt5), [Qt4](dependencies#qt4-macos) | [crosscompile](dependencies-windows#ubuntu-cross-compile), [Qt4](dependencies-windows#windows-os) |
 
 &nbsp;&nbsp;&nbsp; ... platform missing?  Add it [here](Dependencies-FooBar).
-<br><br>
+<br><!-- End Section --><br>
 
 ## Clone the Source Code
 Before preparing the build environment, you must have a copy of the source code*.
@@ -63,7 +63,9 @@ git clone -b master https://github.com/lmms/lmms
    > \* Advanced users may prefer to download a tarball instead.  You may do so here:
 [zip](https://github.com/LMMS/lmms/archive/master.tar.gz) | [tarball](https://github.com/LMMS/lmms/archive/master.tar.gz)<br>
    > \* For [all available branch names click here](../branches)
-<br><br>
+
+
+<br><!-- End Section --><br>
 
 ## Build Environment
 The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration options](https://cmake.org/cmake/help/v3.0/manual/cmake-variables.7.html).  In addition, LMMS adds several options useful for building.  Below are a list of the most standard options.  We recommend using the [CMake Quickstart](#cmake-quickstart) for most purposes.
@@ -103,14 +105,16 @@ The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration
    # from build directory
    cmake .. -DCMAKE_INSTALL_PREFIX=../target/
    ```
-<br><br>
+
+<br><!-- End Section --><br>
 
 ## Compilation
 1. !!Fetch code
 1. !!Minimalist plugins compile
 1. !!Complile with debug flags
 1. !!Full plugins compile
-<br><br>
+
+<br><!-- End Section --><br>
 
 ## Debugging
 !!Debugging steps here
