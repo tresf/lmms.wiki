@@ -131,3 +131,51 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 
 ## Debugging
 !!Debugging steps here
+
+<br><!-- End Section --><br>
+
+## Advanced
+
+### Packaging
+
+| Supported | Format | Platform | Notes |
+|-----------|--------|----------|-------|
+| ✔️       | `.exe` | [Windows](#windows-packaging) | `lmms>=0.4.0` |
+| ✔️       | `.dmg` | [macOS](#macos-packaging) | `lmms>=1.0.0` |
+| ✖️       | `.run` | [Linux Universal](#linux-packaging) | Work in progress, see [#2932](../issues/2932)
+| ❌       | `.deb` | Debian, Ubuntu | See [#1620](../issues/1620). Please contact package maintainers. |
+| ❌       | `.rpm` | Fedora, openSUSE | Related to [#1620](../issues/1620). Please contact package maintainers. |
+
+#### Windows Packaging
+
+This is the most common type for getting features and fixes out to a large number of testers. Assumes you've already [installed dependencies](#dependencies-windows) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).
+```bash
+make package
+```
+> Produces `lmms-1.2.0.123-win64.exe`, where `123` is the number of commits since stable release.
+
+#### MacOS Packaging
+
+Assumes you've already [installed dependencies](#dependencies-macos) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).
+```bash
+make install && make dmg
+```
+
+> Produces `lmms-1.2.0.123-mac10.11.dmg`, where `123` is the number of commits since stable release and `mac10.11` is the macOS version which the package was built on.
+
+#### Linux Packaging
+
+Experimental.  Assumes you've already [installed dependencies](#dependencies-quickstart) and [cloned `jasp00:linux-inst`](../issues/2932) and [configured the build environment](#running-cmake).
+```bash
+make install && make makeself
+```
+
+#### Publishing a Release
+
+Project administrators may wish to package a release to their personal github account or to the entire project.
+
+* Personal Release: e.g. `https://github.com/tresf/lmms/releases` (replace `tresf` with your userid)
+* Project Release: `https://github.com/lmms/lmms/releases`
+
+> Side note: Download statistics are available [here](https://api.github.com/repos/lmms/lmms/releases)
+
