@@ -11,9 +11,9 @@
 * [Compiling](#compiling)
 * [Debugging](#debugging)
 * [Packaging](#packaging)
- * [Windows](#packaging-windows)
- * [macOS](#packaging-macos)
- * [Linux](#packaging-linux)
+   * [Windows](#packaging-windows)
+   * [macOS](#packaging-macos)
+   * [Linux](#packaging-linux)
 
 <br><!-- End Section --><br>
 
