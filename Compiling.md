@@ -61,6 +61,7 @@ git clone -b master https://github.com/lmms/lmms
 ```
    > \* Advanced users may prefer to download a tarball instead.  You may do so here:
 [zip](https://github.com/LMMS/lmms/archive/master.tar.gz)|[tarball](https://github.com/LMMS/lmms/archive/master.tar.gz)
+   > \* A full list of available branch names are available [here](../branches)
 
 ## Build Environment
 The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration options](https://cmake.org/cmake/help/v3.0/manual/cmake-variables.7.html).  In addition, LMMS adds several options useful for building.  Below are a list of the most standard options.  We recommend using the [CMake Quickstart](#cmake-quickstart) for most purposes.
