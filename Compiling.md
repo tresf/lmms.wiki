@@ -70,7 +70,7 @@ git clone -b master https://github.com/lmms/lmms
 
 For most users, this will create a folder `~/lmms` which can be used for building.  If you're already using `~/lmms` for samples you'll see `path 'lmms' already exists`, use an alternate location e.g. `~/Desktop` and try again.
 
-For advanced `git` usage, [[Accessing git repository]].
+&nbsp;&nbsp;&nbsp; ... want to switch branches or fast-forward?  See [[Accessing git repository]].
 
 <br><!-- End Section --><br>
 
