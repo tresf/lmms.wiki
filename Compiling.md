@@ -64,7 +64,7 @@ The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration
 | [`PLUGIN_LIST`](../blob/master/plugins/CMakeLists.txt) | Limit build only to the specified `/plugins/`, used to reduce compile time, such as when [bisecting](https://git-scm.com/docs/git-bisect) | `"audio_file_processor kicker triple_oscillator"` |
 | [`WANT_SDL`, `WANT_SWH`, `WANT_VST`...](../blob/master/CMakeLists.txt) | Toggle on/off a library, dependency or feature | `ON`, `OFF` |
 
-* When provided on command line, all [options](build-options) must be prefixed with `-D`.  Example:
+> \* When provided on command line, all [options](build-options) must be prefixed with `-D`.  Example:
    ```cmake
    cmake -DCMAKE_BUILD_TYPE=Debug
    ```
