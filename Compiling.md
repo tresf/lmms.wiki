@@ -69,6 +69,27 @@ The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration
 > cmake -DCMAKE_BUILD_TYPE=Debug
 > ```
 
+### CMake Quickstart
+1. Prepare `build` and optionally, the `target` directories
+   ```bash
+   cd lmms
+   mkdir build target
+   cd build
+   ```
+
+2. And then choose of the following...
+   #### Building for [Windows](dependencies-windows)*
+   ```bash
+   # from build directory
+   ../cmake/build_mingw64.sh
+   ```
+   > \* For 32-bit,  use `build_mingw32.sh` instead
+
+   #### All other platforms
+   ```bash
+   # from build directory
+   cmake .. -DCMAKE_INSTALL_PREFIX=../target/
+   ```
 
 ## Compilation
 1. !!Fetch code
