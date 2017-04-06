@@ -3,7 +3,7 @@
 
 The following packages are required for building.  Since most desktops offer these libraries through package repositories, we recommend using the [Dependency Quickstart](#dependencies-quickstart) for most purposes.
 
-If a package is not available for your platform, you may need to manually install.
+If a package is not available for your platform, you may need to [manually install](#dependencies-detailed).
 
 ### Dependencies Quickstart
 Recommended.  Each platform requires a [compiler](#compiler) and several [libraries](#libraries).  We've selected the most common settings for you.
