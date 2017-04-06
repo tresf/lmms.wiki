@@ -42,7 +42,6 @@ The following packages are required for building.  Since most desktops offer the
 
    > \*One one or more required for audio playback
 
----
 
 ## Dependencies Quickstart
 Each platform requires a [compiler](#compiler) and several [libraries](#libraries).  We've selected the most common settings for you.
@@ -70,11 +69,13 @@ The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration
    cmake -DCMAKE_BUILD_TYPE=Debug
    ```
 
+
 ## Compilation
 1. !!Fetch code
 1. !!Minimalist plugins compile
 1. !!Complile with debug flags
 1. !!Full plugins compile
+
 
 ## Debugging
 !!Debugging steps here
