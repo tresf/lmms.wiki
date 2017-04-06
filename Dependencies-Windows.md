@@ -14,7 +14,9 @@
     * [Setup Basic Build Environment](#setup-basic-build-environment)
     * [Setup Remaining Dependencies](#setup-remaining-dependencies)
     * [Setup Additional Workarounds](#setup-additional-workarounds)
----
+
+<br><!-- End Section--><br>
+
 
 ## Ubuntu Cross Compile
 Configure a `mingw-w64` cross-compilation environment for building Windows binaries in Ubuntu.
@@ -54,7 +56,10 @@ If Qt4 is required (`lmms<=1.1.0`)
 ```
 sudo apt-get install mingw32-x-qt mingw64-x-qt
 ```
----
+
+&nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
+<br><!-- End Section--><br>
+
 
 ## Windows OS
 Configure a `mingw-w64` environment in Windows using [`msys2`](https://msys2.github.io/) from Start Menu
@@ -117,6 +122,9 @@ mklink /d %SystemDrive%\mingw64 %SystemDrive%\msys64\mingw64
 mklink /d %SystemDrive%\mingw32 %SystemDrive%\msys64\mingw32
 mklink /d %SystemDrive%\home %SystemDrive%\msys64\home
 ```
+
+&nbsp;&nbsp;&nbsp;&nbsp;...done installing?  Next, [clone the source code](Compiling#clone-source-code)
+<br><!-- End Section--><br>
 
 ## Troubleshooting
 
