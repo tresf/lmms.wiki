@@ -29,4 +29,7 @@
    sdl stk portaudio node fltk cartr/qt4/qt
    ```
 
+## Troubleshooting
+
+&nbsp;&nbsp;&nbsp;...nothing here yet, want to [add something](dependencies-opensuse/_edit)?
 
