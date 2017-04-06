@@ -56,7 +56,7 @@ Each platform requires a [compiler](#compiler) and several [libraries](#librarie
 ## Clone the Source Code
 Before preparing the build environment, you must have a copy of the source code*.
 ```bash
-# clone the master branch
+# clone the "master" branch (e.g. "stable-1.2", etc)
 git clone -b master https://github.com/lmms/lmms
 ```
    > \* Advanced users may prefer to download a tarball instead.  You may do so here:
