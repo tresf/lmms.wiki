@@ -54,7 +54,7 @@ Each platform requires a [compiler](#compiler) and several [libraries](#librarie
 &nbsp;&nbsp;&nbsp; ... platform missing?  Add it [here](Dependencies-FooBar).
 <br><!-- End Section --><br>
 
-## Clone the Source Code
+## Clone Source Code
 Before preparing the build environment, you must have a copy of the source code*.
 ```bash
 # clone the "master" branch (e.g. "stable-1.2", etc)
@@ -85,6 +85,7 @@ The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration
 &nbsp;&nbsp;&nbsp; ... still need help?  Ask on our [Discord chat server](https://discord.gg/5kSc32Z)
 
 ### CMake Quickstart
+Assumes you've already [cloned the source code](#clone-source-code)
 1. Prepare `build` and, optionally, the `target` directories
    ```bash
    cd lmms
