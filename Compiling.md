@@ -5,7 +5,19 @@ The following packages are required for building.  Since most desktops offer the
 
 If a package is not available for your platform, you may need to manually install.
 
-### Build Toolchain
+### Dependencies Quickstart
+Recommended.  Each platform requires a [compiler](#compiler) and several [libraries](#libraries).  We've selected the most common settings for you.
+
+| Ubuntu | Debian | Fedora | openSUSE | Arch | macOS | Windows |
+|--------|--------|--------|----------|------|-------|---------|
+| [Qt5](dependencies-ubuntu#qt5), [Qt4](dependencies-ubuntu#qt4) | [Qt4](dependencies-debian#qt4) | [Missing](dependencies-fedora) | [Qt5](dependencies-opensuse#qt5), [Qt4](dependencies-opensuse#qt4) | [Qt5](dependencies-arch) | [Qt5](dependencies-macos#qt5), [Qt4](dependencies#qt4-macos) | [crosscompile](dependencies-windows#ubuntu-cross-compile), [Qt4](dependencies-windows#windows-os) |
+
+&nbsp;&nbsp;&nbsp; ... platform missing?  Add it [here](Dependencies-FooBar).
+
+### Dependencies Detailed
+For advanced users.
+
+#### Build Toolchain
 | Supported | Toolchain | Version | Notes | 
 |-----------|-----------|---------|-------| 
 | ✔️ | [`cmake`](https://cmake.org/) | `2.8.11` | Required for [Qt5](compile#qt5)|
@@ -13,7 +25,7 @@ If a package is not available for your platform, you may need to manually instal
 | ✔️ | [`cmake`](https://cmake.org/) | [`2.8.7`](../blob/stable-1.2/CMakeLists.txt#L1) | [`lmms<=stable-1.2`](../tree/stable-1.2) |
 | ✔️ | [`cmake`](https://cmake.org/) | [`2.4.5`](../blob/stable-1.1/CMakeLists.txt#L1) | [`lmms<=stable-1.1`](../tree/stable-1.1) |
 
-### Compiler
+#### Compiler
 | Supported | Compiler | Version |
 |-----------|----------|---------|
 | ✔️ | [`gcc/g++`](http://gcc.gnu.org/) | `c++11` |
@@ -21,7 +33,7 @@ If a package is not available for your platform, you may need to manually instal
 | ✔️ | [`mingw-w64`](https://sourceforge.net/projects/mingw-w64/) |  | 
 | ❌  | [`msvc++`](https://visualstudio.com/vs/cplusplus/) | Not yet supported |
 
-### Libraries
+#### Libraries
 
 | Required | Library | Version | Description | 
 |----------|---------|---------|-------------|
@@ -44,14 +56,6 @@ If a package is not available for your platform, you may need to manually instal
 
    > \*One one or more required for audio playback
 
-### Dependencies Quickstart
-Each platform requires a [compiler](#compiler) and several [libraries](#libraries).  We've selected the most common settings for you.
-
-| Ubuntu | Debian | Fedora | openSUSE | Arch | macOS | Windows |
-|--------|--------|--------|----------|------|-------|---------|
-| [Qt5](dependencies-ubuntu#qt5), [Qt4](dependencies-ubuntu#qt4) | [Qt4](dependencies-debian#qt4) | [Missing](dependencies-fedora) | [Qt5](dependencies-opensuse#qt5), [Qt4](dependencies-opensuse#qt4) | [Qt5](dependencies-arch) | [Qt5](dependencies-macos#qt5), [Qt4](dependencies#qt4-macos) | [crosscompile](dependencies-windows#ubuntu-cross-compile), [Qt4](dependencies-windows#windows-os) |
-
-&nbsp;&nbsp;&nbsp; ... platform missing?  Add it [here](Dependencies-FooBar).
 <br><!-- End Section --><br>
 
 
