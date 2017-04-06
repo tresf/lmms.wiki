@@ -66,6 +66,7 @@ git clone -b master https://github.com/lmms/lmms
 [zip](https://github.com/LMMS/lmms/archive/master.tar.gz) | [tarball](https://github.com/LMMS/lmms/archive/master.tar.gz)<br>
    > \* For all available [branch names e.g. `master`, `stable-1.2` click here](../branches)
 
+For most users, this will create a folder `~/lmms` which can be used for building.  If you're already using `~/lmms` you'll see `path 'lmms' already exists`, use an alternate location e.g. `cd ~/Desktop` and try again.
 
 <br><!-- End Section --><br>
 
