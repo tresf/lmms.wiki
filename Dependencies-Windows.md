@@ -17,7 +17,6 @@
 
 <br><!-- End Section--><br>
 
-
 ## Ubuntu Cross Compile
 Configure a `mingw-w64` cross-compilation environment for building Windows binaries in Ubuntu.
 
