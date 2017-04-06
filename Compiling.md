@@ -53,6 +53,23 @@ Each platform requires a [compiler](#compiler) and several [libraries](#librarie
 
 &nbsp;&nbsp;&nbsp; ... platform missing?  Add it [here](Dependencies-FooBar).
 
+## Build Environment
+The [`cmake` toolchain](#build-toolchain) offers several built-in configuration options.  In addition, LMMS adds several options useful for building.  Below are a list of the most standard options.
+
+### Build Options
+| Option | Description | Common Values |
+|--------|-------------|-------|
+| [`FORCE_VERSION`](../blob/master/cmake/modules/VersionInfo.cmake) | Force version within software | `internal`, `1.2.3` |
+| `CMAKE_BUILD_TYPE` | Force build to include debugging symbols | `Release`, `Debug`, `RelWithDebInfo` |
+| `CMAKE_INSTALL_PREFIX` | Install to non-standard location (recommended) | `../install` |
+| [`PLUGIN_LIST`](../blob/master/plugins/CMakeLists.txt) | Limit build only to the specified `/plugins/`, used to reduce compile time, such as when [bisecting](https://git-scm.com/docs/git-bisect) | `"audio_file_processor kicker triple_oscillator"` |
+| [`WANT_SDL`, `WANT_SWH`, `WANT_VST`...](../blob/master/CMakeLists.txt) | Toggle on/off a library, dependency or feature | `ON`, `OFF` |
+
+* When provided on command line, all [options](build-options) must be prefixed with `-D`.  Example:
+   ```cmake
+   cmake -DCMAKE_BUILD_TYPE=Debug
+   ```
+
 ## Compilation
 1. !!Fetch code
 1. !!Minimalist plugins compile
