@@ -196,4 +196,4 @@ Using [GitHub releases](https://help.github.com/articles/creating-releases/), Pr
 
 > Download statistics are available [here](https://api.github.com/repos/lmms/lmms/releases)
 
-All releases should be published with basic [release notes](https://github.com/LMMS/lmms/releases/tag/v1.1.0).
+&nbsp;&nbsp;&nbsp; ... example release notes available [here](../releases/tag/v1.1.0).
