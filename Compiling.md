@@ -101,7 +101,7 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 
    #### Running CMake
    ```bash
-   # from "build" directory
+   # from "lmms/build" directory
    cmake .. -DCMAKE_INSTALL_PREFIX=../target/
    ```
 
@@ -109,7 +109,7 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 
    #### Running CMake for [Windows](dependencies-windows)*
    ```bash
-   # from "build" directory
+   # from "lmms/build" directory
    ../cmake/build_mingw64.sh
    ```
    > \* For 32-bit,  use `build_mingw32.sh` instead
@@ -120,10 +120,12 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 
 
 ## Compilation
-1. !!Fetch code
-1. !!Minimalist plugins compile
-1. !!Complile with debug flags
-1. !!Full plugins compile
+Assumes you've already [installed dependencies](#dependencies-quickstart) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).
+
+   ```bash
+   # from "lmms/build" directory
+   make -j4
+   ```
 
 <br><!-- End Section --><br>
 
@@ -150,23 +152,26 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 
 This is the most common type for getting features and fixes out to a large number of testers. Assumes you've already [installed dependencies](#dependencies-windows) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).  Once completed, the release should be [published](#publishing-a-release) for others to download.
 ```bash
+# from "lmms/build" directory
 make package
 ```
-> Produces `lmms-1.2.0.123-win64.exe`, where `123` is the number of commits since stable release.
+> Try `explorer .` to see it in Explorer. Produces `lmms-1.2.0.123-win64.exe`, where `123` is the number of commits since stable release.
 
 #### MacOS Packaging
 
 Assumes you've already [installed dependencies](#dependencies-macos) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).  Once completed, the release should be [published](#publishing-a-release) for others to download.
 ```bash
+# from "lmms/build" directory
 make install && make dmg
 ```
 
-> Produces `lmms-1.2.0.123-mac10.11.dmg`, where `123` is the number of commits since stable release and `mac10.11` is the macOS version which the package was built on.
+> Try `open .` to see it in Finder.  Produces `lmms-1.2.0.123-mac10.11.dmg`, where `123` is the number of commits since stable release and `mac10.11` is the macOS version which the package was built on.
 
 #### Linux Packaging
 
 Experimental.  Assumes you've already [installed dependencies](#dependencies-quickstart) and [cloned `jasp00:linux-inst`](../issues/2932) and [configured the build environment](#running-cmake).  Once completed, the release should be [published](#publishing-a-release) for others to download.
 ```bash
+# from "lmms/build" directory
 make install && make makeself
 ```
 
