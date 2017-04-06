@@ -134,9 +134,9 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 
 <br><!-- End Section --><br>
 
-## Advanced
 
-### Packaging
+
+## Packaging
 
 | Supported | Format | Platform | Notes |
 |-----------|--------|----------|-------|
