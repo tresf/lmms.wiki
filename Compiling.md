@@ -61,13 +61,12 @@ Alternately, you may download and compile each dependency manually.  This is rec
 
 
 ## Clone Source Code
-Before preparing the build environment, you must have a copy of the source code*.
+Before preparing the build environment, you must have a [`branch`](../branches) copy of the source code*.
 ```bash
 # clone the "master" branch (e.g. "stable-1.2", etc)
 git clone -b master https://github.com/lmms/lmms
 ```
-   > \* Advanced users may prefer to download a tarball instead: [zip](https://github.com/LMMS/lmms/archive/master.tar.gz) | [tarball](https://github.com/LMMS/lmms/archive/master.tar.gz)<br>
-   > \* More branch names e.g. `stable-1.0`, `stable-1.1` [click here](../branches)
+   > \* Advanced users may prefer to download a tarball instead: [zip](https://github.com/LMMS/lmms/archive/master.tar.gz) | [tarball](https://github.com/LMMS/lmms/archive/master.tar.gz)
 
 For most users, this will create a folder `~/lmms` which can be used for building.  If you're already using `~/lmms` for samples you'll see `path 'lmms' already exists`, use an alternate location e.g. `~/Desktop` and try again.
 
