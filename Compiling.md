@@ -62,7 +62,7 @@ git clone -b master https://github.com/lmms/lmms
 ```
    > \* Advanced users may prefer to download a tarball instead.  You may do so here:
 [zip](https://github.com/LMMS/lmms/archive/master.tar.gz) | [tarball](https://github.com/LMMS/lmms/archive/master.tar.gz)<br>
-   > \* For [all available branch names click here](../branches)
+   > \* For [all available branch names (`master`, `stable-1.2`, etc) click here](../branches)
 
 
 <br><!-- End Section --><br>
