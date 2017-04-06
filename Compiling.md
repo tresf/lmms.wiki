@@ -11,9 +11,9 @@
 * [Compiling](#compiling)
 * [Debugging](#debugging)
 * [Packaging](#packaging)
-   * [Windows Installer, using nsis](#packaging-windows)
-   * [MacOS Installer, using appdmg](#packaging-macos)
-   * [Linux Installer, using makeself](#packaging-linux)
+   * [Windows Installer (using nsis)](#packaging-windows)
+   * [MacOS Installer (using appdmg)](#packaging-macos)
+   * [Linux Installer (using makeself)](#packaging-linux)
 
 <br><!-- End Section --><br>
 
