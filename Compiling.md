@@ -98,13 +98,15 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
    cd build
    ```
 
-2. And then choose of the following...
+2. And then choose one of the following...
    #### Building for [Windows](dependencies-windows)*
    ```bash
    # from build directory
    ../cmake/build_mingw64.sh
    ```
    > \* For 32-bit,  use `build_mingw32.sh` instead
+
+   -- OR --
 
    #### All other platforms
    ```bash
