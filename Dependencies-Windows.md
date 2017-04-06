@@ -117,3 +117,7 @@ mklink /d %SystemDrive%\mingw64 %SystemDrive%\msys64\mingw64
 mklink /d %SystemDrive%\mingw32 %SystemDrive%\msys64\mingw32
 mklink /d %SystemDrive%\home %SystemDrive%\msys64\home
 ```
+
+## Troubleshooting
+
+&nbsp;&nbsp;&nbsp;...nothing here yet, want to [add something](dependencies-opensuse/_edit)?
