@@ -148,33 +148,27 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
 
 #### Windows Packaging
 
-This is the most common type for getting features and fixes out to a large number of testers. Assumes you've already [installed dependencies](#dependencies-windows) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).
+This is the most common type for getting features and fixes out to a large number of testers. Assumes you've already [installed dependencies](#dependencies-windows) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).  Once completed, the release should be [published](#publishing-a-release) for others to download.
 ```bash
 make package
 ```
 > Produces `lmms-1.2.0.123-win64.exe`, where `123` is the number of commits since stable release.
 
-Once completed, the release should be [published](#publishing-a-release) for others to download.
-
 #### MacOS Packaging
 
-Assumes you've already [installed dependencies](#dependencies-macos) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).
+Assumes you've already [installed dependencies](#dependencies-macos) and [cloned the source code](#clone-source-code) and [configured the build environment](#running-cmake).  Once completed, the release should be [published](#publishing-a-release) for others to download.
 ```bash
 make install && make dmg
 ```
-
-Once completed, the release should be [published](#publishing-a-release) for others to download.
 
 > Produces `lmms-1.2.0.123-mac10.11.dmg`, where `123` is the number of commits since stable release and `mac10.11` is the macOS version which the package was built on.
 
 #### Linux Packaging
 
-Experimental.  Assumes you've already [installed dependencies](#dependencies-quickstart) and [cloned `jasp00:linux-inst`](../issues/2932) and [configured the build environment](#running-cmake).
+Experimental.  Assumes you've already [installed dependencies](#dependencies-quickstart) and [cloned `jasp00:linux-inst`](../issues/2932) and [configured the build environment](#running-cmake).  Once completed, the release should be [published](#publishing-a-release) for others to download.
 ```bash
 make install && make makeself
 ```
-
-Once completed, the release should be [published](#publishing-a-release) for others to download.
 
 #### Publishing a Release
 
