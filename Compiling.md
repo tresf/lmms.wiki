@@ -54,6 +54,8 @@ Each platform requires a [compiler](#compiler) and several [libraries](#librarie
 &nbsp;&nbsp;&nbsp; ... platform missing?  Add it [here](Dependencies-FooBar).
 <br><!-- End Section --><br>
 
+
+
 ## Clone Source Code
 Before preparing the build environment, you must have a copy of the source code*.
 ```bash
@@ -66,6 +68,8 @@ git clone -b master https://github.com/lmms/lmms
 
 
 <br><!-- End Section --><br>
+
+
 
 ## Build Environment
 The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration options](https://cmake.org/cmake/help/v3.0/manual/cmake-variables.7.html).  In addition, LMMS adds several options useful for building.  Below are a list of the most standard options.  We recommend using the [CMake Quickstart](#cmake-quickstart) for most purposes.
@@ -109,6 +113,8 @@ Assumes you've already [cloned the source code](#clone-source-code)
 
 <br><!-- End Section --><br>
 
+
+
 ## Compilation
 1. !!Fetch code
 1. !!Minimalist plugins compile
@@ -116,6 +122,8 @@ Assumes you've already [cloned the source code](#clone-source-code)
 1. !!Full plugins compile
 
 <br><!-- End Section --><br>
+
+
 
 ## Debugging
 !!Debugging steps here
