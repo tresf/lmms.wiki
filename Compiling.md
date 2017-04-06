@@ -98,20 +98,22 @@ Assumes you've already [installed dependencies](#dependencies-quickstart) and [c
    ```
 
 2. And then choose one of the following...
-   #### Building for [Windows](dependencies-windows)*
+
+   #### Running CMake
+   ```bash
+   # from "build" directory
+   cmake .. -DCMAKE_INSTALL_PREFIX=../target/
+   ```
+
+   -- OR --
+
+   #### Running CMake for [Windows](dependencies-windows)*
    ```bash
    # from "build" directory
    ../cmake/build_mingw64.sh
    ```
    > \* For 32-bit,  use `build_mingw32.sh` instead
 
-   -- OR --
-
-   #### All other platforms
-   ```bash
-   # from "build" directory
-   cmake .. -DCMAKE_INSTALL_PREFIX=../target/
-   ```
 
 <br><!-- End Section --><br>
 
