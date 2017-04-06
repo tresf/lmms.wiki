@@ -42,7 +42,6 @@ The following packages are required for building.  Since most desktops offer the
 
    > \*One one or more required for audio playback
 
-
 ### Dependencies Quickstart
 Each platform requires a [compiler](#compiler) and several [libraries](#libraries).  We've selected the most common settings for you.
 
@@ -53,7 +52,7 @@ Each platform requires a [compiler](#compiler) and several [libraries](#librarie
 &nbsp;&nbsp;&nbsp; ... platform missing?  Add it [here](Dependencies-FooBar).
 
 ## Build Environment
-The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration options](https://cmake.org/cmake/help/v3.0/manual/cmake-variables.7.html).  In addition, LMMS adds several options useful for building.  Below are a list of the most standard options.
+The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration options](https://cmake.org/cmake/help/v3.0/manual/cmake-variables.7.html).  In addition, LMMS adds several options useful for building.  Below are a list of the most standard options.  We recommend using the [CMake Quickstart](#cmake-quickstart) for most purposes.
 
 ### Build Options
 | Option* | Description | Common Values |
