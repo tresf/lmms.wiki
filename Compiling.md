@@ -60,7 +60,7 @@ Before preparing the build environment, you must have a copy of the source code*
 git clone -b master https://github.com/lmms/lmms
 ```
    > \* Advanced users may prefer to download a tarball instead.  You may do so here:
-[zip](https://github.com/LMMS/lmms/archive/master.tar.gz)|[tarball](https://github.com/LMMS/lmms/archive/master.tar.gz)<br>
+[zip](https://github.com/LMMS/lmms/archive/master.tar.gz) | [tarball](https://github.com/LMMS/lmms/archive/master.tar.gz)<br>
    > \* For [all available branch names click here](../branches)
 
 ## Build Environment
