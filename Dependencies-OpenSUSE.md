@@ -16,3 +16,7 @@ libstdc++-devel-32bit libstdc++48-devel-32bit libstdc++6-devel-gcc6 \
 libstdc++6-devel-gcc6-32bit gcc-32bit gcc-c++-32bit fluidsynth fluidsynth-devel \
 libgig-devel wine-devel wine-devel-32bit libqt4-devel
 ```
+
+## Troubleshooting
+
+Nothing here yet, want to [add something](_edit)?
