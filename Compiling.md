@@ -70,7 +70,7 @@ The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration
 &nbsp;&nbsp;&nbsp; ... still need help?  Ask on our [Discord chat server](https://discord.gg/5kSc32Z)
 
 ### CMake Quickstart
-1. Prepare `build` and optionally, the `target` directories
+1. Prepare `build` and, optionally, the `target` directories
    ```bash
    cd lmms
    mkdir build target
