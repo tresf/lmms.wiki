@@ -172,7 +172,7 @@ make install && make makeself
 
 #### Publishing a Release
 
-Project administrators may wish to package a release to their personal github account or to the entire project.
+Using [GitHub releases](https://help.github.com/articles/creating-releases/), Project administrators may wish to package a release to their personal github account or to the entire project.
 
 * **Personal Release**: Used for distributing early feature or test packages.
    * URL: `https://github.com/tresf/lmms/releases` (replace `tresf` with your `@github` id)
