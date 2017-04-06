@@ -90,7 +90,7 @@ The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration
 &nbsp;&nbsp;&nbsp; ... still need help?  Ask on our [Discord chat server](https://discord.gg/5kSc32Z)
 
 ### CMake Quickstart
-Assumes you've already [cloned the source code](#clone-source-code)
+Assumes you've already [installed dependencies](#dependencies-quickstart) and [cloned the source code](#clone-source-code)
 1. Prepare `build` and, optionally, the `target` directories
    ```bash
    cd lmms
