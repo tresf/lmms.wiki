@@ -54,14 +54,14 @@ Each platform requires a [compiler](#compiler) and several [libraries](#librarie
 &nbsp;&nbsp;&nbsp; ... platform missing?  Add it [here](Dependencies-FooBar).
 
 ## Build Environment
-The [`cmake` toolchain](#build-toolchain) offers several built-in configuration options.  In addition, LMMS adds several options useful for building.  Below are a list of the most standard options.
+The [`cmake` toolchain](#build-toolchain) offers several [built-in configuration options](https://cmake.org/cmake/help/v3.0/manual/cmake-variables.7.html).  In addition, LMMS adds several options useful for building.  Below are a list of the most standard options.
 
 ### Build Options
 | Option | Description | Common Values |
 |--------|-------------|-------|
 | [`FORCE_VERSION`](../blob/master/cmake/modules/VersionInfo.cmake) | Force version within software | `internal`, `1.2.3` |
-| `CMAKE_BUILD_TYPE` | Force build to include debugging symbols | `Release`, `Debug`, `RelWithDebInfo` |
-| `CMAKE_INSTALL_PREFIX` | Install to non-standard location (recommended) | `../install` |
+| [`CMAKE_BUILD_TYPE`](https://cmake.org/cmake/help/v3.0/variable/CMAKE_BUILD_TYPE.html) | Force build to include debugging or optimization symbols | `Release`, `Debug`, `RelWithDebInfo` |
+| [`CMAKE_INSTALL_PREFIX`](https://cmake.org/cmake/help/v3.0/variable/CMAKE_INSTALL_PREFIX.html) | Install to non-standard location (recommended) | `../install` |
 | [`PLUGIN_LIST`](../blob/master/plugins/CMakeLists.txt) | Limit build only to the specified `/plugins/`, used to reduce compile time, such as when [bisecting](https://git-scm.com/docs/git-bisect) | `"audio_file_processor kicker triple_oscillator"` |
 | [`WANT_SDL`, `WANT_SWH`, `WANT_VST`...](../blob/master/CMakeLists.txt) | Toggle on/off a library, dependency or feature | `ON`, `OFF` |
 
