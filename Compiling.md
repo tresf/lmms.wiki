@@ -177,5 +177,7 @@ Project administrators may wish to package a release to their personal github ac
 * Personal Release: e.g. `https://github.com/tresf/lmms/releases` (replace `tresf` with your userid)
 * Project Release: `https://github.com/lmms/lmms/releases`
 
-> Side note: Download statistics are available [here](https://api.github.com/repos/lmms/lmms/releases)
+> Download statistics are available [here](https://api.github.com/repos/lmms/lmms/releases)
+
+All releases should be published with basic release notes, to publisher's discretion.
 
