@@ -174,8 +174,10 @@ make install && make makeself
 
 Project administrators may wish to package a release to their personal github account or to the entire project.
 
-* Personal Release: e.g. `https://github.com/tresf/lmms/releases` (replace `tresf` with your userid)
-* Project Release: `https://github.com/lmms/lmms/releases`
+* **Personal Release**: Used for distributing early feature or test packages.
+   * URL: `https://github.com/tresf/lmms/releases` (replace `tresf` with your `@github` id)
+* **Project Release**: Used for distributing official stable and release candidate packages.
+   * URL: `https://github.com/lmms/lmms/releases`
 
 > Download statistics are available [here](https://api.github.com/repos/lmms/lmms/releases)
 
