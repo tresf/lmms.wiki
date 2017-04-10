@@ -2,7 +2,6 @@ Per https://github.com/LMMS/lmms/pull/3489#issuecomment-292976079
 
 To reduce the merge conflicts in the sf2 tug-of-war, we should always leverage the same exact commit when re-enabling it.  This should make PRs easier to automatically merge.
 
-
 ```bash
 # change branch as needed
 branch=qt5-embed-no-fluid
