@@ -1,3 +1,6 @@
+Per https://github.com/LMMS/lmms/pull/3489#issuecomment-292976079
+
+
 ```bash
 # change branch as needed
 branch=qt5-embed-no-fluid
