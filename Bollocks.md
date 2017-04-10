@@ -8,6 +8,7 @@ git remote add jasp00 https://github.com/jasp00/lmms
 git fetch jasp00
 
 git checkout "$branch"
-git cherry-pick ea386e9 # Enable SF2 commit
+# enables SF2 support
+git cherry-pick ea386e9
 git push origin "$branch"
 ```
