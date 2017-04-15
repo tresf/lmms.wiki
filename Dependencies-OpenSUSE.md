@@ -22,4 +22,9 @@ libgig-devel wine-devel wine-devel-32bit libqt4-devel
 
 ## Troubleshooting
 
-&nbsp;&nbsp;&nbsp;...nothing here yet, want to [add something](dependencies-opensuse/_edit)?
+The following package has been reported to fix `wine gcc++ failed`
+```bash
+zypper install gcc48-32bit
+```
+
+&nbsp;&nbsp;&nbsp;...want to [add something](dependencies-opensuse/_edit)?
