@@ -26,5 +26,3 @@ The following package has been reported to fix `wine gcc++ failed`
 ```bash
 zypper install gcc48-32bit
 ```
-
-&nbsp;&nbsp;&nbsp;...want to [add something](dependencies-opensuse/_edit)?
