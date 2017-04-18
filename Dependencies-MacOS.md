@@ -34,5 +34,11 @@
 
 ## Troubleshooting
 
-&nbsp;&nbsp;&nbsp;...nothing here yet, want to [add something](dependencies-opensuse/_edit)?
+### Library Loading Issues
+   ```bash
+   export DYLD_PRINT_LIBRARIES=1
+   <path_to>/LMMS.app/Contents/MacOS/lmms
+   ```
+
+&nbsp;&nbsp;&nbsp;...want to [add something](dependencies-opensuse/_edit)?
 
