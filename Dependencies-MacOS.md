@@ -37,7 +37,7 @@
 ### Library Loading Issues
    ```bash
    export DYLD_PRINT_LIBRARIES=1
-   /Applications/LMMS.app/Contents/MacOS/lmms  # or ./LMMS.app/Contents/MacOS/lmms
+   /Applications/LMMS.app/Contents/MacOS/lmms  # or build/LMMS.app/Contents/MacOS/lmms
    ```
 
 &nbsp;&nbsp;&nbsp;...want to [add something](dependencies-opensuse/_edit)?
