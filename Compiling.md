@@ -167,8 +167,8 @@ For a comprehensive tutorial, see also [Debugging LMMS](Debugging LMMS)
    ```bash
    # from "lmms/build" directory
    cmake .. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=../target/
-   # -- OR --
-   cmake .. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=../target/
+   # -- OR for better performance --
+   cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=../target/
    ``` 
 ### Debugging with `gdb`
 Assuming you have `gcc`, you'll need `gdb` installed via `apt-get`, `dnf`, `pacman`, etc.
