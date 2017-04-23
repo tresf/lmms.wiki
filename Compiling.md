@@ -161,7 +161,9 @@ Compilation errors are usually attributed to missing packages, misconfigured sys
 
 ## Debugging
 Debugging LMMS requires a re-run of the `cmake` command, but with the debug symbols turned on.
-### Debug Building
+For a comprehensive tutorial, see also [Debugging LMMS](Debugging LMMS)
+
+### Adding Debug Symbols
    ```bash
    # from "lmms/build" directory
    cmake .. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=../target/
@@ -169,16 +171,25 @@ Debugging LMMS requires a re-run of the `cmake` command, but with the debug symb
    cmake .. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=../target/
    ``` 
 ### Debugging with `gdb`
-Assuming you have `gdb` installed via `apt-get`, `dnf`, `pacman`, etc.
+Assuming you have `gcc`, you'll need `gdb` installed via `apt-get`, `dnf`, `pacman`, etc.
    ```bash
    gdb lmms
    # or alternately gdb ../target/bin/lmms
    (gdb) run
    # once you hit the crash, CTRL + C
-   thread backtrace all
+   backtrace full
    ```
 
-   **Note:** For mac, use `lldb LMMS.app/Contents/MacOS/lmms` instead.
+### Debugging with `lldb`
+Assuming you have `clang`, you'll need `lldb` installed via `brew`, `pkg_add`, etc.
+   ```bash
+   lldb lmms
+   # or alternately lldb ../target/bin/lmms
+   # macOS, use `lldb LMMS.app/Contents/MacOS/lmms`
+   (lldb) run
+   # once you hit the crash, CTRL + C
+   thread backtrace full
+   ```
 
 <br><!-- End Section --><br>
 
