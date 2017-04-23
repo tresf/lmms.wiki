@@ -171,7 +171,7 @@ For a comprehensive tutorial, see also [Debugging LMMS](Debugging LMMS)
    cmake .. -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_INSTALL_PREFIX=../target/
    ``` 
 ### Debugging with `gdb`
-Assuming you have `gcc`, you'll need `gdb` installed via `apt-get`, `dnf`, `pacman`, etc.
+Assuming you have `gcc` (most common), you'll need `gdb` installed via `apt-get`, `dnf`, `pacman`, etc.
    ```bash
    gdb lmms
    # or alternately gdb ../target/bin/lmms
@@ -181,7 +181,7 @@ Assuming you have `gcc`, you'll need `gdb` installed via `apt-get`, `dnf`, `pacm
    ```
 
 ### Debugging with `lldb`
-Assuming you have `clang`, you'll need `lldb` installed via `brew`, `pkg_add`, etc.
+Assuming you have `clang` (macOS, FreeBSD), you'll need `lldb` installed via `brew`, `pkg_add`, etc.
    ```bash
    lldb lmms
    # or alternately lldb ../target/bin/lmms
