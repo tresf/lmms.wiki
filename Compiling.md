@@ -161,7 +161,7 @@ Compilation errors are usually attributed to missing packages, misconfigured sys
 
 ## Debugging
 Debugging LMMS requires a re-run of the `cmake` command, but with the debug symbols turned on.
-For a comprehensive tutorial, see also [Debugging LMMS](Debugging LMMS)
+For a comprehensive tutorial, see also [[Debugging LMMS]]
 
 ### Adding Debug Symbols
    ```bash
