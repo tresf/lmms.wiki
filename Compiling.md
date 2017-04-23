@@ -160,7 +160,25 @@ Compilation errors are usually attributed to missing packages, misconfigured sys
 
 
 ## Debugging
-!!Debugging steps here
+Debugging LMMS requires a re-run of the `cmake` command, but with the debug symbols turned on.
+### Debug Building
+   ```bash
+   # from "lmms/build" directory
+   cmake .. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=../target/
+   # -- OR --
+   cmake .. -DCMAKE_BUILD_TYPE=Debug -DCMAKE_INSTALL_PREFIX=../target/
+   ``` 
+### Debugging with `gdb`
+Assuming you have `gdb` installed via `apt-get`, `dnf`, `pacman`, etc.
+   ```bash
+   gdb lmms
+   # or alternately gdb ../target/bin/lmms
+   (gdb) run
+   # once you hit the crash, CTRL + C
+   thread backtrace all
+   ```
+
+   **Note:** For mac, use `lldb LMMS.app/Contents/MacOS/lmms` instead.
 
 <br><!-- End Section --><br>
 
