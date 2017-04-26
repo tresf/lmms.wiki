@@ -1,3 +1,11 @@
+
+# This tutorial has moved here: [[Compiling]].  Please update your bookmarks
+
+
+### Below is kept for archive purposes only and will be removed
+
+---
+
 ### Dependencies
 
 **The following dependencies should be met before compiling LMMS:**
