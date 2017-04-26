@@ -22,6 +22,7 @@ libxinerama-dev libxft-dev libgig-dev git libqt4-dev
 
 ## Troubleshooting
 ### winegcc: g++ failed
+### fatal error: bits/c++config.h: No such file or directory
 On some 64-bit systems, you may also need to run
 ```bash
 # fixes compilation terminated. winegcc: g++ failed
