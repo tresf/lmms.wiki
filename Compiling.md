@@ -1,5 +1,3 @@
-[•](fake_link)
-
 ## Contents
 * [Dependencies](#dependencies)
    * [Dependencies Quickstart](#dependencies-quickstart)
